@@ -6,7 +6,7 @@
     "description": "Accounting Law",
     "subjects": [],
     "owner": "Hickman Pierson, Annalee",
-    "updated": "2025-06-06 16:51:18",
+    "updated": "2026-06-16 18:03:11",
     "isLocalGuide": true
   },
   {
@@ -16,7 +16,7 @@
     "description": "Legal resources for researching administrative law.",
     "subjects": [],
     "owner": "Haight, Iantha",
-    "updated": "2024-06-11 20:31:01",
+    "updated": "2026-05-15 19:03:05",
     "isLocalGuide": true
   },
   {
@@ -26,7 +26,17 @@
     "description": "Sources of Primary Law for Afghanistan, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-11-19 21:05:01",
+    "updated": "2026-08-31 19:42:36",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1521204,
+    "name": "AI-Assisted Transcription: 1926 U.S. Code Project",
+    "url": "https://guides.law.byu.edu/c.php?g=1521204",
+    "description": "Technical documentation, prompts, workflow design, and open-source tools",
+    "subjects": [],
+    "owner": "Blazzard, Garrett",
+    "updated": "2026-07-07 19:55:29",
     "isLocalGuide": true
   },
   {
@@ -36,7 +46,7 @@
     "description": "Sources of Primary Law for Albania, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-01-22 16:18:40",
+    "updated": "2026-08-31 19:09:29",
     "isLocalGuide": true
   },
   {
@@ -46,7 +56,7 @@
     "description": "Sources of Primary Law for Algeria, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-10 21:19:28",
+    "updated": "2026-07-27 18:56:22",
     "isLocalGuide": true
   },
   {
@@ -56,7 +66,7 @@
     "description": "Sources of Primary Law for American Samoa, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-01-22 16:22:23",
+    "updated": "2026-07-27 18:57:07",
     "isLocalGuide": true
   },
   {
@@ -66,7 +76,7 @@
     "description": "Sources of Primary Law for Andorra, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-01-22 16:25:07",
+    "updated": "2026-07-27 18:57:52",
     "isLocalGuide": true
   },
   {
@@ -76,7 +86,7 @@
     "description": "Sources of Primary Law for Angola, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-20 18:24:02",
+    "updated": "2026-07-06 18:53:57",
     "isLocalGuide": true
   },
   {
@@ -86,7 +96,7 @@
     "description": "Sources of Primary Law for Anguilla, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-01-22 16:27:13",
+    "updated": "2026-07-06 18:53:57",
     "isLocalGuide": true
   },
   {
@@ -96,7 +106,7 @@
     "description": "Sources of Primary Law for Antarctica, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-01-27 16:28:54",
+    "updated": "2026-09-28 17:50:30",
     "isLocalGuide": true
   },
   {
@@ -106,7 +116,7 @@
     "description": "Sources of Primary Law for Antigua and Barbuda, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-20 18:26:36",
+    "updated": "2026-09-28 19:25:36",
     "isLocalGuide": true
   },
   {
@@ -126,7 +136,7 @@
     "description": "Sources of Primary Law for Argentina, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-20 18:28:29",
+    "updated": "2026-09-28 20:35:15",
     "isLocalGuide": true
   },
   {
@@ -136,7 +146,7 @@
     "description": "Sources of Primary Law for Armenia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-20 22:17:42",
+    "updated": "2026-09-29 15:47:40",
     "isLocalGuide": true
   },
   {
@@ -146,7 +156,7 @@
     "description": "Sources of Primary Law for Aruba, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-01-23 23:06:50",
+    "updated": "2026-06-16 18:03:13",
     "isLocalGuide": true
   },
   {
@@ -166,7 +176,7 @@
     "description": "Sources of Primary Law for Australia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-26 16:43:00",
+    "updated": "2026-09-29 20:41:31",
     "isLocalGuide": true
   },
   {
@@ -176,7 +186,7 @@
     "description": "Sources of Primary Law for Austria, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-26 16:53:05",
+    "updated": "2026-10-02 19:30:49",
     "isLocalGuide": true
   },
   {
@@ -186,7 +196,7 @@
     "description": "Sources of Primary Law for Azerbaijan, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-26 17:04:25",
+    "updated": "2026-10-05 15:45:02",
     "isLocalGuide": true
   },
   {
@@ -196,7 +206,7 @@
     "description": "Sources of Primary Law for Bahrain, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-03-05 20:38:41",
+    "updated": "2026-10-05 17:25:36",
     "isLocalGuide": true
   },
   {
@@ -206,7 +216,7 @@
     "description": "Sources of Primary Law for Bangladesh, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-03 21:33:35",
+    "updated": "2026-10-05 19:17:44",
     "isLocalGuide": true
   },
   {
@@ -215,8 +225,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1108619",
     "description": "A research guide to resources for banking law.",
     "subjects": [],
-    "owner": "Staheli, Kory",
-    "updated": "2024-07-11 16:04:33",
+    "owner": "Haight, Iantha",
+    "updated": "2026-07-06 18:30:54",
     "isLocalGuide": true
   },
   {
@@ -226,7 +236,7 @@
     "description": "LibGuide: Bankruptcy Law",
     "subjects": [],
     "owner": "Haight, Iantha",
-    "updated": "2024-08-22 23:20:23",
+    "updated": "2026-06-16 18:03:11",
     "isLocalGuide": true
   },
   {
@@ -236,7 +246,7 @@
     "description": "Sources of Primary Law for Barbados, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-03 17:18:39",
+    "updated": "2026-10-05 20:52:17",
     "isLocalGuide": true
   },
   {
@@ -246,7 +256,7 @@
     "description": "Sources of Primary Law for Belarus, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:34:59",
+    "updated": "2026-10-13 16:09:34",
     "isLocalGuide": true
   },
   {
@@ -256,7 +266,7 @@
     "description": "Sources of Primary Law for Belgium, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:35:12",
+    "updated": "2026-10-13 18:05:49",
     "isLocalGuide": true
   },
   {
@@ -266,7 +276,7 @@
     "description": "Sources of Primary Law for Belize, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:35:26",
+    "updated": "2026-10-13 20:54:10",
     "isLocalGuide": true
   },
   {
@@ -276,7 +286,7 @@
     "description": "Sources of Primary Law for Benin, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:37:37",
+    "updated": "2026-10-19 17:17:14",
     "isLocalGuide": true
   },
   {
@@ -286,7 +296,7 @@
     "description": "Sources of Primary Law for Bermuda, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:37:50",
+    "updated": "2026-07-27 19:07:08",
     "isLocalGuide": true
   },
   {
@@ -296,7 +306,7 @@
     "description": "Sources of Primary Law for Bhutan, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-01 20:20:03",
+    "updated": "2026-10-19 20:44:07",
     "isLocalGuide": true
   },
   {
@@ -306,7 +316,7 @@
     "description": "Sources of Primary Law for Bolivia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-03 17:18:31",
+    "updated": "2026-10-20 17:02:24",
     "isLocalGuide": true
   },
   {
@@ -316,7 +326,7 @@
     "description": "Sources of Primary Law for Bosnia and Herzegovina, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2024-09-24 20:38:41",
+    "updated": "2026-10-20 17:55:34",
     "isLocalGuide": true
   },
   {
@@ -326,7 +336,7 @@
     "description": "Sources of Primary Law for Botswana, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-02 18:11:15",
+    "updated": "2026-10-20 19:11:03",
     "isLocalGuide": true
   },
   {
@@ -335,8 +345,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1484062",
     "description": "Sources of Primary Law for Brazil, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-25 21:02:57",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-09 20:41:17",
     "isLocalGuide": true
   },
   {
@@ -346,7 +356,7 @@
     "description": "Sources of Primary Law for British Indian Ocean, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:39:03",
+    "updated": "2026-07-06 18:53:57",
     "isLocalGuide": true
   },
   {
@@ -356,7 +366,7 @@
     "description": "Sources of Primary Law for British Virgin Islands, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:39:17",
+    "updated": "2026-07-27 20:58:10",
     "isLocalGuide": true
   },
   {
@@ -366,7 +376,7 @@
     "description": "Sources of Primary Law for Brunei, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:39:34",
+    "updated": "2026-10-20 19:32:44",
     "isLocalGuide": true
   },
   {
@@ -376,7 +386,7 @@
     "description": "Sources of Primary Law for Bulgaria, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:39:46",
+    "updated": "2026-10-23 15:27:21",
     "isLocalGuide": true
   },
   {
@@ -386,7 +396,7 @@
     "description": "Sources of Primary Law for Burkina Faso, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:40:01",
+    "updated": "2026-10-23 16:04:00",
     "isLocalGuide": true
   },
   {
@@ -396,7 +406,7 @@
     "description": "Sources of Primary Law for Burundi, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:40:13",
+    "updated": "2026-10-23 16:17:57",
     "isLocalGuide": true
   },
   {
@@ -406,7 +416,7 @@
     "description": "A guide about researching company information.",
     "subjects": [],
     "owner": "Haight, Iantha",
-    "updated": "2025-05-29 01:22:29",
+    "updated": "2026-10-05 20:20:44",
     "isLocalGuide": true
   },
   {
@@ -416,7 +426,7 @@
     "description": "LibGuide: Business Association Law",
     "subjects": [],
     "owner": "Haight, Iantha",
-    "updated": "2024-08-22 23:20:23",
+    "updated": "2026-06-16 18:03:11",
     "isLocalGuide": true
   },
   {
@@ -426,7 +436,7 @@
     "description": "Sources of Primary Law for Cambodia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-05 21:47:52",
+    "updated": "2026-10-23 16:43:57",
     "isLocalGuide": true
   },
   {
@@ -436,7 +446,7 @@
     "description": "Sources of Primary Law for Cameroon, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-02 18:11:15",
+    "updated": "2026-10-23 16:58:44",
     "isLocalGuide": true
   },
   {
@@ -446,7 +456,7 @@
     "description": "Sources of Primary Law for Canada, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-01 20:17:30",
+    "updated": "2026-10-20 19:00:17",
     "isLocalGuide": true
   },
   {
@@ -456,7 +466,7 @@
     "description": "Sources of Primary Law for Cape Verde, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-02 18:11:15",
+    "updated": "2026-10-23 17:20:36",
     "isLocalGuide": true
   },
   {
@@ -466,7 +476,7 @@
     "description": "Sources of Primary Law for Cayman Islands, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:41:20",
+    "updated": "2026-07-27 19:15:36",
     "isLocalGuide": true
   },
   {
@@ -476,7 +486,7 @@
     "description": "Sources of Primary Law for Central African Republic, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:41:33",
+    "updated": "2026-10-26 17:50:11",
     "isLocalGuide": true
   },
   {
@@ -486,7 +496,7 @@
     "description": "Sources of Primary Law for Chad, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-02 18:11:15",
+    "updated": "2026-10-27 15:30:06",
     "isLocalGuide": true
   },
   {
@@ -496,7 +506,7 @@
     "description": "Sources of Primary Law for Chechnya",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:42:04",
+    "updated": "2026-07-06 18:53:57",
     "isLocalGuide": true
   },
   {
@@ -506,7 +516,7 @@
     "description": "Sources of Primary Law for Chile, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:42:17",
+    "updated": "2026-10-27 17:49:39",
     "isLocalGuide": true
   },
   {
@@ -516,7 +526,7 @@
     "description": "Sources of Primary Law for China, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-10 21:30:37",
+    "updated": "2026-10-30 18:25:12",
     "isLocalGuide": true
   },
   {
@@ -526,7 +536,7 @@
     "description": "Sources of Primary Law for Christmas Island, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:42:40",
+    "updated": "2026-07-06 18:53:57",
     "isLocalGuide": true
   },
   {
@@ -536,7 +546,7 @@
     "description": "LibGuide: Civil Procedure",
     "subjects": [],
     "owner": "Nevers, Shawn",
-    "updated": "2024-04-18 23:32:42",
+    "updated": "2026-11-30 17:44:25",
     "isLocalGuide": true
   },
   {
@@ -545,8 +555,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1455079",
     "description": "LibGuide: Civil Rights",
     "subjects": [],
-    "owner": "Staheli, Kory",
-    "updated": "2025-04-02 19:59:38",
+    "owner": "Hickman Pierson, Annalee",
+    "updated": "2026-07-06 18:56:51",
     "isLocalGuide": true
   },
   {
@@ -556,7 +566,7 @@
     "description": "Sources of Primary Law for Colombia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:42:53",
+    "updated": "2026-09-09 20:42:03",
     "isLocalGuide": true
   },
   {
@@ -566,7 +576,7 @@
     "description": "LibGuide: Commercial Law",
     "subjects": [],
     "owner": "Haight, Iantha",
-    "updated": "2024-04-18 23:32:42",
+    "updated": "2026-06-16 18:03:12",
     "isLocalGuide": true
   },
   {
@@ -576,7 +586,7 @@
     "description": "LibGuide: Communications Law",
     "subjects": [],
     "owner": "Nevers, Shawn",
-    "updated": "2024-06-07 00:03:45",
+    "updated": "2026-07-10 21:29:01",
     "isLocalGuide": true
   },
   {
@@ -586,7 +596,7 @@
     "description": "Sources of Primary Law for Comoros, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:43:05",
+    "updated": "2026-10-30 19:53:19",
     "isLocalGuide": true
   },
   {
@@ -596,7 +606,7 @@
     "description": "This research guide covers choice of law resources (online and print), plus private international law and Lynn Wardle articles.",
     "subjects": [],
     "owner": "Haight, Iantha",
-    "updated": "2024-04-18 23:32:42",
+    "updated": "2026-06-16 18:03:12",
     "isLocalGuide": true
   },
   {
@@ -606,7 +616,7 @@
     "description": "Sources of Primary Law for Democratic Republic of the Congo, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-03 20:31:47",
+    "updated": "2026-10-30 20:39:16",
     "isLocalGuide": true
   },
   {
@@ -616,7 +626,7 @@
     "description": "Sources of Primary Law for Republic of Congo, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-02 18:11:15",
+    "updated": "2026-07-27 19:20:11",
     "isLocalGuide": true
   },
   {
@@ -626,7 +636,7 @@
     "description": "Databases and print materials for researching U.S. federal and state constitutional law",
     "subjects": [],
     "owner": "Haight, Iantha",
-    "updated": "2024-10-11 23:16:42",
+    "updated": "2026-06-16 18:03:13",
     "isLocalGuide": true
   },
   {
@@ -636,7 +646,7 @@
     "description": "Covers online and print resources for early United States constitutional law and history.",
     "subjects": [],
     "owner": "Nevers, Shawn",
-    "updated": "2024-04-18 23:32:41",
+    "updated": "2026-06-16 18:03:11",
     "isLocalGuide": true
   },
   {
@@ -645,8 +655,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=315267",
     "description": "LibGuide: Construction Law",
     "subjects": [],
-    "owner": "Staheli, Kory",
-    "updated": "2024-08-22 23:20:23",
+    "owner": "Hickman Pierson, Annalee",
+    "updated": "2026-07-06 18:31:47",
     "isLocalGuide": true
   },
   {
@@ -656,7 +666,7 @@
     "description": "Sources of Primary Law for Cook Islands, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:43:50",
+    "updated": "2026-07-27 19:21:00",
     "isLocalGuide": true
   },
   {
@@ -665,8 +675,18 @@
     "url": "https://guides.law.byu.edu/c.php?g=315225",
     "description": "Selected resources useful for general IP and Copyright research.",
     "subjects": [],
-    "owner": "Assistants, Reference",
-    "updated": "2025-11-12 21:32:05",
+    "owner": "Brown, Melanie",
+    "updated": "2026-07-06 16:54:09",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1530600,
+    "name": "Corporate Compliance Casebook Research - Nelson & Dishman",
+    "url": "https://guides.law.byu.edu/c.php?g=1530600",
+    "description": "A guide to resources for research projects supporting the development of J.S. Nelson and Elysa Dishman's forthcoming corporate compliance casebook from West Academic",
+    "subjects": [],
+    "owner": "Haight, Iantha",
+    "updated": "2026-05-19 22:24:24",
     "isLocalGuide": true
   },
   {
@@ -676,7 +696,7 @@
     "description": "Sources of Primary Law for Costa Rica, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:44:09",
+    "updated": "2026-11-02 17:15:04",
     "isLocalGuide": true
   },
   {
@@ -686,7 +706,7 @@
     "description": "Sources of Primary Law for Cote d'Ivoire, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:44:20",
+    "updated": "2026-11-02 17:46:54",
     "isLocalGuide": true
   },
   {
@@ -695,8 +715,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1107754",
     "description": "A research guide to resources for criminal law.",
     "subjects": [],
-    "owner": "Staheli, Kory",
-    "updated": "2024-07-11 16:19:07",
+    "owner": "Brown, Melanie",
+    "updated": "2026-07-07 14:01:48",
     "isLocalGuide": true
   },
   {
@@ -706,7 +726,7 @@
     "description": "Sources of Primary Law for Croatia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:44:34",
+    "updated": "2026-11-02 18:21:43",
     "isLocalGuide": true
   },
   {
@@ -716,7 +736,7 @@
     "description": "Sources of Primary Law for Cuba, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:44:46",
+    "updated": "2026-11-13 21:15:26",
     "isLocalGuide": true
   },
   {
@@ -726,7 +746,7 @@
     "description": "Sources of Primary Law for Cyprus, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:44:55",
+    "updated": "2026-11-13 22:05:07",
     "isLocalGuide": true
   },
   {
@@ -736,7 +756,7 @@
     "description": "Sources of Primary Law for Czechia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:45:07",
+    "updated": "2026-11-23 18:29:19",
     "isLocalGuide": true
   },
   {
@@ -746,7 +766,7 @@
     "description": "Sources of Primary Law for Denmark, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:45:21",
+    "updated": "2026-11-23 19:57:59",
     "isLocalGuide": true
   },
   {
@@ -756,7 +776,7 @@
     "description": "Sources of Primary Law for Djibouti, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:50:44",
+    "updated": "2026-11-25 17:53:28",
     "isLocalGuide": true
   },
   {
@@ -766,7 +786,7 @@
     "description": "Sources of Primary Law for Dominica, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:50:58",
+    "updated": "2026-11-25 18:46:47",
     "isLocalGuide": true
   },
   {
@@ -776,7 +796,7 @@
     "description": "Sources of Primary Law for Dominican Republic, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:51:08",
+    "updated": "2026-11-25 20:35:10",
     "isLocalGuide": true
   },
   {
@@ -786,7 +806,7 @@
     "description": "Sources of Primary Law for Ecuador, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:51:18",
+    "updated": "2026-12-01 18:16:58",
     "isLocalGuide": true
   },
   {
@@ -796,7 +816,7 @@
     "description": "LibGuide: Education Law",
     "subjects": [],
     "owner": "Nevers, Shawn",
-    "updated": "2024-08-22 23:20:24",
+    "updated": "2026-06-16 18:03:11",
     "isLocalGuide": true
   },
   {
@@ -806,7 +826,7 @@
     "description": "Sources of Primary Law for Egypt, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-10 21:18:33",
+    "updated": "2026-12-01 18:51:46",
     "isLocalGuide": true
   },
   {
@@ -816,7 +836,17 @@
     "description": "Sources of Primary Law for El Salvador, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:51:42",
+    "updated": "2026-12-01 19:38:00",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1529899,
+    "name": "Election Law",
+    "url": "https://guides.law.byu.edu/c.php?g=1529899",
+    "description": "LibGuide: Election Law",
+    "subjects": [],
+    "owner": "Nevers, Shawn",
+    "updated": "2026-07-06 18:32:23",
     "isLocalGuide": true
   },
   {
@@ -825,8 +855,18 @@
     "url": "https://guides.law.byu.edu/c.php?g=315279",
     "description": "LibGuide: Entertainment Law",
     "subjects": [],
-    "owner": "Hickman Pierson, Annalee",
-    "updated": "2025-05-29 01:32:15",
+    "owner": "Brown, Melanie",
+    "updated": "2026-06-25 20:36:54",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1520373,
+    "name": "Entrepreneurship/Starting a Company in Utah",
+    "url": "https://guides.law.byu.edu/c.php?g=1520373",
+    "description": "Resources for starting a company",
+    "subjects": [],
+    "owner": "Haight, Iantha",
+    "updated": "2026-07-31 20:56:48",
     "isLocalGuide": true
   },
   {
@@ -836,7 +876,7 @@
     "description": "LibGuide: Environmental Law",
     "subjects": [],
     "owner": "Hickman Pierson, Annalee",
-    "updated": "2025-04-28 18:43:56",
+    "updated": "2026-10-15 20:35:16",
     "isLocalGuide": true
   },
   {
@@ -846,7 +886,7 @@
     "description": "Sources of Primary Law for Equatorial Guinea, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:51:54",
+    "updated": "2026-12-01 20:21:52",
     "isLocalGuide": true
   },
   {
@@ -856,7 +896,7 @@
     "description": "Sources of Primary Law for Eritrea, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-02 18:11:15",
+    "updated": "2026-12-01 20:52:23",
     "isLocalGuide": true
   },
   {
@@ -866,7 +906,7 @@
     "description": "Sources of Primary Law for Estonia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:52:15",
+    "updated": "2026-12-01 21:23:45",
     "isLocalGuide": true
   },
   {
@@ -876,7 +916,7 @@
     "description": "Sources of Primary Law for Swaziland, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:52:25",
+    "updated": "2026-12-01 21:59:00",
     "isLocalGuide": true
   },
   {
@@ -886,7 +926,7 @@
     "description": "Sources of Primary Law for Ethiopia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-02 18:11:15",
+    "updated": "2026-12-01 22:12:36",
     "isLocalGuide": true
   },
   {
@@ -895,8 +935,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1482709",
     "description": "General information on the European Union and the legal systems therein. ",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-12 20:10:44",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-10-26 16:44:38",
     "isLocalGuide": true
   },
   {
@@ -905,8 +945,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1410148",
     "description": "A research guide to resources for evidence law.",
     "subjects": [],
-    "owner": "Staheli, Kory",
-    "updated": "2024-07-10 17:38:28",
+    "owner": "Brown, Melanie",
+    "updated": "2026-07-07 01:08:56",
     "isLocalGuide": true
   },
   {
@@ -915,8 +955,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1107995",
     "description": "A research guide to resources for family law.",
     "subjects": [],
-    "owner": "Staheli, Kory",
-    "updated": "2024-07-11 16:40:52",
+    "owner": "Kellems, Kristen",
+    "updated": "2026-07-06 18:33:17",
     "isLocalGuide": true
   },
   {
@@ -926,7 +966,7 @@
     "description": "Sources of Primary Law for the Federated States of Micronesia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:52:50",
+    "updated": "2026-07-27 19:28:55",
     "isLocalGuide": true
   },
   {
@@ -936,7 +976,7 @@
     "description": "Sources of Primary Law for Fiji, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:53:03",
+    "updated": "2026-07-27 19:29:12",
     "isLocalGuide": true
   },
   {
@@ -946,7 +986,7 @@
     "description": "Sources of Primary Law for Finland, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-05-27 22:53:15",
+    "updated": "2026-07-27 19:29:26",
     "isLocalGuide": true
   },
   {
@@ -956,7 +996,7 @@
     "description": "LibGuide: Foreign & International Law",
     "subjects": [],
     "owner": "Kellems, Kristen",
-    "updated": "2026-01-15 20:37:38",
+    "updated": "2026-11-09 17:31:48",
     "isLocalGuide": true
   },
   {
@@ -966,7 +1006,7 @@
     "description": "Sources of Primary Law for France, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-10 20:56:22",
+    "updated": "2026-11-13 21:18:06",
     "isLocalGuide": true
   },
   {
@@ -975,8 +1015,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=315322",
     "description": "LibGuide: Free and Low-Cost Legal Research",
     "subjects": [],
-    "owner": "Nevers, Shawn",
-    "updated": "2025-02-06 16:01:32",
+    "owner": "Hickman Pierson, Annalee",
+    "updated": "2026-06-12 19:47:42",
     "isLocalGuide": true
   },
   {
@@ -986,7 +1026,7 @@
     "description": "LibGuide: Free and Low-Cost Legal Resources in Utah",
     "subjects": [],
     "owner": "Hickman Pierson, Annalee",
-    "updated": "2025-05-09 18:08:59",
+    "updated": "2026-08-07 20:17:41",
     "isLocalGuide": true
   },
   {
@@ -995,8 +1035,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1475087",
     "description": "LibGuide: Freedom of Religion",
     "subjects": [],
-    "owner": "Campbell, Bree",
-    "updated": "2026-02-10 21:04:16",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-06-01 17:52:35",
     "isLocalGuide": true
   },
   {
@@ -1006,7 +1046,7 @@
     "description": "Sources of Primary Law for French Polynesia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:50:50",
+    "updated": "2026-07-06 18:53:58",
     "isLocalGuide": true
   },
   {
@@ -1016,7 +1056,7 @@
     "description": "Sources of Primary Law for Gabon, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:51:27",
+    "updated": "2026-07-06 18:53:58",
     "isLocalGuide": true
   },
   {
@@ -1025,8 +1065,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1484515",
     "description": "Sources of Primary Law for the Gambia, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-25 21:23:22",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-21 18:44:21",
     "isLocalGuide": true
   },
   {
@@ -1036,7 +1076,7 @@
     "description": "Sources of Primary Law for Gaza Strip, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:52:02",
+    "updated": "2026-06-16 18:03:14",
     "isLocalGuide": true
   },
   {
@@ -1046,7 +1086,7 @@
     "description": "LibGuide: Gender and the Law",
     "subjects": [],
     "owner": "Hickman Pierson, Annalee",
-    "updated": "2025-06-06 17:27:44",
+    "updated": "2026-07-06 19:00:40",
     "isLocalGuide": true
   },
   {
@@ -1056,7 +1096,7 @@
     "description": "Sources of Primary Law for Georgia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:52:27",
+    "updated": "2026-07-07 17:48:49",
     "isLocalGuide": true
   },
   {
@@ -1066,7 +1106,7 @@
     "description": "Sources of Primary Law for Germany, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:52:44",
+    "updated": "2026-07-27 19:30:11",
     "isLocalGuide": true
   },
   {
@@ -1076,7 +1116,7 @@
     "description": "Sources of Primary Law for Ghana, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-02 18:11:15",
+    "updated": "2026-07-27 19:30:35",
     "isLocalGuide": true
   },
   {
@@ -1086,7 +1126,7 @@
     "description": "Sources of Primary Law for Gibraltar, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:53:15",
+    "updated": "2026-07-27 19:31:00",
     "isLocalGuide": true
   },
   {
@@ -1096,7 +1136,7 @@
     "description": "Sources of Primary Law for Greece, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:53:30",
+    "updated": "2026-07-27 19:31:17",
     "isLocalGuide": true
   },
   {
@@ -1106,7 +1146,7 @@
     "description": "Sources of Primary Law for Greenland, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:53:51",
+    "updated": "2026-07-27 19:31:34",
     "isLocalGuide": true
   },
   {
@@ -1116,7 +1156,7 @@
     "description": "Sources of Primary Law for Grenada, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:55:56",
+    "updated": "2026-07-21 19:38:46",
     "isLocalGuide": true
   },
   {
@@ -1126,7 +1166,7 @@
     "description": "Sources of Primary Law for Guadeloupe, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:56:18",
+    "updated": "2026-07-14 19:41:17",
     "isLocalGuide": true
   },
   {
@@ -1136,7 +1176,7 @@
     "description": "Sources of Primary Law for Guatemala, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:56:37",
+    "updated": "2026-07-27 19:32:27",
     "isLocalGuide": true
   },
   {
@@ -1146,7 +1186,7 @@
     "description": "Sources of Primary Law for Guernsey, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:57:06",
+    "updated": "2026-07-15 18:32:22",
     "isLocalGuide": true
   },
   {
@@ -1156,7 +1196,7 @@
     "description": "Sources of Primary Law for Guinea, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:57:22",
+    "updated": "2026-07-15 18:47:54",
     "isLocalGuide": true
   },
   {
@@ -1166,7 +1206,7 @@
     "description": "Sources of Primary Law for Guinea-Bissau, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:57:48",
+    "updated": "2026-07-16 15:46:30",
     "isLocalGuide": true
   },
   {
@@ -1176,7 +1216,7 @@
     "description": "Sources of Primary Law for Guyana, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:58:01",
+    "updated": "2026-07-27 19:32:48",
     "isLocalGuide": true
   },
   {
@@ -1186,7 +1226,7 @@
     "description": "Sources of Primary Law for Haiti, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:58:16",
+    "updated": "2026-07-27 19:33:03",
     "isLocalGuide": true
   },
   {
@@ -1195,8 +1235,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=315294",
     "description": "LibGuide: Health Law",
     "subjects": [],
-    "owner": "Assistants, Reference",
-    "updated": "2024-08-22 23:20:24",
+    "owner": "Brown, Melanie",
+    "updated": "2026-06-16 18:03:11",
     "isLocalGuide": true
   },
   {
@@ -1206,7 +1246,7 @@
     "description": "Sources of Primary Law for Holy See, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:58:30",
+    "updated": "2026-07-27 19:33:31",
     "isLocalGuide": true
   },
   {
@@ -1216,7 +1256,7 @@
     "description": "Sources of Primary Law for Honduras, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:58:45",
+    "updated": "2026-07-27 19:35:01",
     "isLocalGuide": true
   },
   {
@@ -1226,7 +1266,7 @@
     "description": "Sources of Primary Law for Hong Kong, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-10 21:28:32",
+    "updated": "2026-07-27 19:17:14",
     "isLocalGuide": true
   },
   {
@@ -1235,8 +1275,18 @@
     "url": "https://guides.law.byu.edu/c.php?g=1474477",
     "description": "LibGuide: Human Rights",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-12 20:06:19",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-09 20:30:59",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1510552,
+    "name": "Humanitarian Law",
+    "url": "https://guides.law.byu.edu/c.php?g=1510552",
+    "description": "LibGuide: Humanitarian Law",
+    "subjects": [],
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-09 20:06:02",
     "isLocalGuide": true
   },
   {
@@ -1246,7 +1296,7 @@
     "description": "Sources of Primary Law for Hungary, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:59:24",
+    "updated": "2026-09-04 15:57:58",
     "isLocalGuide": true
   },
   {
@@ -1256,7 +1306,7 @@
     "description": "Sources of Primary Law for Iceland, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 15:59:39",
+    "updated": "2026-08-10 19:19:21",
     "isLocalGuide": true
   },
   {
@@ -1266,7 +1316,7 @@
     "description": "This guide provides information about resources related to U.S.  immigration law.",
     "subjects": [],
     "owner": "Hickman Pierson, Annalee",
-    "updated": "2026-01-09 22:38:55",
+    "updated": "2026-10-05 20:20:44",
     "isLocalGuide": true
   },
   {
@@ -1276,7 +1326,7 @@
     "description": "Sources of Primary Law for India, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-10 21:31:01",
+    "updated": "2026-10-20 18:51:32",
     "isLocalGuide": true
   },
   {
@@ -1285,8 +1335,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1109023",
     "description": "A research guide to resources for Indian law.",
     "subjects": [],
-    "owner": "Staheli, Kory",
-    "updated": "2024-08-22 23:16:43",
+    "owner": "Hickman Pierson, Annalee",
+    "updated": "2026-07-06 18:57:23",
     "isLocalGuide": true
   },
   {
@@ -1296,7 +1346,7 @@
     "description": "Sources of Primary Law for Indonesia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-10 21:31:19",
+    "updated": "2026-08-10 19:35:25",
     "isLocalGuide": true
   },
   {
@@ -1305,8 +1355,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=315323",
     "description": "Selected resources useful for general IP research.",
     "subjects": [],
-    "owner": "Assistants, Reference",
-    "updated": "2025-11-12 21:32:31",
+    "owner": "Brown, Melanie",
+    "updated": "2026-06-25 20:40:02",
     "isLocalGuide": true
   },
   {
@@ -1316,7 +1366,17 @@
     "description": "A guide to researching legal issues pertaining to international arbitration",
     "subjects": [],
     "owner": "Haight, Iantha",
-    "updated": "2025-08-15 22:35:01",
+    "updated": "2026-05-28 16:08:56",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1533152,
+    "name": "International Law",
+    "url": "https://guides.law.byu.edu/c.php?g=1533152",
+    "description": "LibGuide: International Law",
+    "subjects": [],
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-09 19:50:40",
     "isLocalGuide": true
   },
   {
@@ -1326,7 +1386,7 @@
     "description": "Sources of Primary Law for Iran, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-03 21:34:42",
+    "updated": "2026-09-18 17:08:23",
     "isLocalGuide": true
   },
   {
@@ -1336,7 +1396,7 @@
     "description": "Sources of Primary Law for Iraq, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-10 21:20:09",
+    "updated": "2026-09-21 17:40:48",
     "isLocalGuide": true
   },
   {
@@ -1346,7 +1406,7 @@
     "description": "Sources of Primary Law for Ireland, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:01:15",
+    "updated": "2026-09-21 20:39:40",
     "isLocalGuide": true
   },
   {
@@ -1356,7 +1416,7 @@
     "description": "Sources of Primary Law for Isle of Man, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:01:33",
+    "updated": "2026-07-27 19:43:57",
     "isLocalGuide": true
   },
   {
@@ -1365,8 +1425,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1484076",
     "description": "Sources of Primary Law for Israel, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-25 21:30:14",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 19:45:25",
     "isLocalGuide": true
   },
   {
@@ -1376,7 +1436,7 @@
     "description": "Sources of Primary Law for Italy, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-10 21:12:24",
+    "updated": "2026-09-22 16:39:20",
     "isLocalGuide": true
   },
   {
@@ -1386,7 +1446,7 @@
     "description": "Sources of Primary Law for Jamaica, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:02:24",
+    "updated": "2026-09-21 19:38:17",
     "isLocalGuide": true
   },
   {
@@ -1396,7 +1456,7 @@
     "description": "Sources of Primary Law for Jan Mayen, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:04:08",
+    "updated": "2026-06-16 18:03:15",
     "isLocalGuide": true
   },
   {
@@ -1406,7 +1466,7 @@
     "description": "Sources of Primary Law for Japan, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-10 21:28:52",
+    "updated": "2026-10-20 18:45:02",
     "isLocalGuide": true
   },
   {
@@ -1416,7 +1476,7 @@
     "description": "Sources of Primary Law for Jersey, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:04:37",
+    "updated": "2026-07-27 19:50:29",
     "isLocalGuide": true
   },
   {
@@ -1425,8 +1485,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1484490",
     "description": "Sources of Primary Law for Jordan, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 21:21:21",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 19:51:45",
     "isLocalGuide": true
   },
   {
@@ -1436,7 +1496,7 @@
     "description": "Sources of Primary Law for Kazakhstan, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:05:42",
+    "updated": "2026-09-15 18:27:50",
     "isLocalGuide": true
   },
   {
@@ -1446,7 +1506,7 @@
     "description": "Sources of Primary Law for Kenya, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-02 18:11:15",
+    "updated": "2026-09-18 19:09:07",
     "isLocalGuide": true
   },
   {
@@ -1456,7 +1516,17 @@
     "description": "Sources of Primary Law for Kiribati, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:06:20",
+    "updated": "2026-09-18 19:21:57",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1538666,
+    "name": "Kosovo",
+    "url": "https://guides.law.byu.edu/c.php?g=1538666",
+    "description": "Sources of Primary Law for Turkmenistan, available to the general public",
+    "subjects": [],
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-10-22 18:54:19",
     "isLocalGuide": true
   },
   {
@@ -1466,7 +1536,7 @@
     "description": "Sources of Primary Law for Kuwait, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:06:39",
+    "updated": "2026-09-18 19:26:58",
     "isLocalGuide": true
   },
   {
@@ -1476,7 +1546,7 @@
     "description": "Sources of Primary Law for Kyrgyzstan, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:08:00",
+    "updated": "2026-09-18 20:18:59",
     "isLocalGuide": true
   },
   {
@@ -1486,7 +1556,17 @@
     "description": "LibGuide: Labor and Employment Law",
     "subjects": [],
     "owner": "Nevers, Shawn",
-    "updated": "2024-04-18 23:32:41",
+    "updated": "2026-08-19 18:40:39",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1533544,
+    "name": "Land Use Law",
+    "url": "https://guides.law.byu.edu/c.php?g=1533544",
+    "description": "LibGuide: Land Use Law",
+    "subjects": [],
+    "owner": "Brown, Melanie",
+    "updated": "2026-07-06 22:14:37",
     "isLocalGuide": true
   },
   {
@@ -1496,7 +1576,7 @@
     "description": "Sources of Primary Law for Laos, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:08:16",
+    "updated": "2026-09-21 19:54:10",
     "isLocalGuide": true
   },
   {
@@ -1506,7 +1586,7 @@
     "description": "Sources of Primary Law for Latvia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:08:30",
+    "updated": "2026-09-18 21:01:26",
     "isLocalGuide": true
   },
   {
@@ -1515,8 +1595,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1448042",
     "description": "LibGuide: Law and Religion",
     "subjects": [],
-    "owner": "Campbell, Bree",
-    "updated": "2026-02-10 21:16:33",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-09 19:41:27",
     "isLocalGuide": true
   },
   {
@@ -1526,7 +1606,7 @@
     "description": "Sources of Primary Law for Lebanon, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-10 21:20:59",
+    "updated": "2026-09-18 20:46:29",
     "isLocalGuide": true
   },
   {
@@ -1536,7 +1616,7 @@
     "description": "LibGuide: Legal Directories",
     "subjects": [],
     "owner": "Nevers, Shawn",
-    "updated": "2024-08-22 23:15:51",
+    "updated": "2026-07-08 19:36:28",
     "isLocalGuide": true
   },
   {
@@ -1546,7 +1626,7 @@
     "description": "LibGuide: Legal History",
     "subjects": [],
     "owner": "Nevers, Shawn",
-    "updated": "2026-03-10 17:24:09",
+    "updated": "2026-07-30 18:25:46",
     "isLocalGuide": true
   },
   {
@@ -1556,7 +1636,7 @@
     "description": "Basic legal research resources and guides.",
     "subjects": [],
     "owner": "Nevers, Shawn",
-    "updated": "2026-01-21 23:34:29",
+    "updated": "2026-06-16 18:03:12",
     "isLocalGuide": true
   },
   {
@@ -1566,7 +1646,7 @@
     "description": "Legal research help for Professor Moore's Legal Scholarship Seminar.",
     "subjects": [],
     "owner": "Nevers, Shawn",
-    "updated": "2024-07-31 20:55:14",
+    "updated": "2026-05-15 19:03:06",
     "isLocalGuide": true
   },
   {
@@ -1576,7 +1656,7 @@
     "description": "LibGuide: Legal Tech Resources for Students and Faculty",
     "subjects": [],
     "owner": "Hafen, Nick",
-    "updated": "2025-11-13 21:17:24",
+    "updated": "2026-11-30 21:46:53",
     "isLocalGuide": true
   },
   {
@@ -1586,7 +1666,7 @@
     "description": "Helpful tips and resources for researching legislative history.",
     "subjects": [],
     "owner": "Nevers, Shawn",
-    "updated": "2025-01-07 18:06:53",
+    "updated": "2026-07-08 17:05:57",
     "isLocalGuide": true
   },
   {
@@ -1596,7 +1676,7 @@
     "description": "Sources of Primary Law for Lesotho, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:15:12",
+    "updated": "2026-09-21 20:16:17",
     "isLocalGuide": true
   },
   {
@@ -1606,7 +1686,7 @@
     "description": "Sources of Primary Law for Liberia, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-02 18:11:15",
+    "updated": "2026-09-11 19:30:41",
     "isLocalGuide": true
   },
   {
@@ -1616,7 +1696,7 @@
     "description": "Sources of Primary Law for Libya, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-12-02 18:11:15",
+    "updated": "2026-09-21 20:29:09",
     "isLocalGuide": true
   },
   {
@@ -1626,7 +1706,7 @@
     "description": "Sources of Primary Law for Liechtenstein, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:15:57",
+    "updated": "2026-09-21 16:54:38",
     "isLocalGuide": true
   },
   {
@@ -1636,7 +1716,7 @@
     "description": "Sources of Primary Law for Lithuania, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:16:12",
+    "updated": "2026-09-11 15:52:05",
     "isLocalGuide": true
   },
   {
@@ -1646,7 +1726,7 @@
     "description": "How to use specific legal resources.",
     "subjects": [],
     "owner": "Nevers, Shawn",
-    "updated": "2024-09-24 20:43:09",
+    "updated": "2026-06-16 18:03:13",
     "isLocalGuide": true
   },
   {
@@ -1656,7 +1736,7 @@
     "description": "Sources of Primary Law for Luxembourg, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:16:25",
+    "updated": "2026-09-15 17:36:43",
     "isLocalGuide": true
   },
   {
@@ -1665,18 +1745,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1484549",
     "description": "Sources of Primary Law for Macau, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-25 23:46:00",
-    "isLocalGuide": true
-  },
-  {
-    "id": 1484552,
-    "name": "Macedonia, The Former Yugoslav Republic of",
-    "url": "https://guides.law.byu.edu/c.php?g=1484552",
-    "description": "Sources of Primary Law for Macedonia, available to the general public.",
-    "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-26 16:58:36",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:58",
     "isLocalGuide": true
   },
   {
@@ -1685,8 +1755,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1487386",
     "description": "Sources of Primary Law for Madagascar, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-26 17:09:33",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:03:23",
     "isLocalGuide": true
   },
   {
@@ -1695,8 +1765,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1487404",
     "description": "Sources of Primary Law for Malawi, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-26 19:21:26",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:03:58",
     "isLocalGuide": true
   },
   {
@@ -1705,8 +1775,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1487409",
     "description": "Sources of Primary Law for Malaysia, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-27 20:28:50",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-09 20:51:59",
     "isLocalGuide": true
   },
   {
@@ -1715,8 +1785,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1487419",
     "description": "Sources of Primary Law for Maldives, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-27 21:17:44",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-21 18:29:43",
     "isLocalGuide": true
   },
   {
@@ -1725,8 +1795,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1487524",
     "description": "Sources of Primary Law for Mali, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-27 21:36:27",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:58",
     "isLocalGuide": true
   },
   {
@@ -1735,8 +1805,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1488188",
     "description": "Sources of Primary Law for Malta, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-03-05 18:35:37",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-04 16:02:55",
     "isLocalGuide": true
   },
   {
@@ -1745,8 +1815,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1488310",
     "description": "Sources of Primary Law for Marshall Islands, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-03-05 18:42:02",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:05:23",
     "isLocalGuide": true
   },
   {
@@ -1755,8 +1825,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1488339",
     "description": "Sources of Primary Law for Martinique, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-03-05 18:58:33",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:58",
     "isLocalGuide": true
   },
   {
@@ -1765,8 +1835,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1488532",
     "description": "Sources of Primary Law for Mauritania, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-03-06 18:25:35",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:58",
     "isLocalGuide": true
   },
   {
@@ -1775,8 +1845,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1488536",
     "description": "Sources of Primary Law for Mauritius, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-03-06 18:48:48",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-02 14:29:58",
     "isLocalGuide": true
   },
   {
@@ -1785,8 +1855,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1491232",
     "description": "Sources of Primary Law for Mexico, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-04 21:24:32",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-02 14:44:36",
     "isLocalGuide": true
   },
   {
@@ -1795,8 +1865,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1491332",
     "description": "Sources of Primary Law for Moldova, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-04 21:46:33",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:58",
     "isLocalGuide": true
   },
   {
@@ -1805,8 +1875,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1491340",
     "description": "Sources of Primary Law for Monaco, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-29 16:49:59",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:08:14",
     "isLocalGuide": true
   },
   {
@@ -1815,8 +1885,18 @@
     "url": "https://guides.law.byu.edu/c.php?g=1484535",
     "description": "Sources of Primary Law for Mongolia, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-05 21:47:52",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-04 15:24:26",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1537573,
+    "name": "Montenegro",
+    "url": "https://guides.law.byu.edu/c.php?g=1537573",
+    "description": "Sources of Primary Law for Montenegro, available to the general public",
+    "subjects": [],
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-10-22 18:54:43",
     "isLocalGuide": true
   },
   {
@@ -1826,7 +1906,7 @@
     "description": "This resource guide covers print and online resources for legal and Mormon history during the life of Joseph Smith (1805-1844).",
     "subjects": [],
     "owner": "Haight, Iantha",
-    "updated": "2021-11-20 00:42:59",
+    "updated": "2026-06-16 18:03:12",
     "isLocalGuide": true
   },
   {
@@ -1836,7 +1916,7 @@
     "description": "This resource guide covers print and online resources for legal and Mormon history during the Utah Territorial era (1847-1896).",
     "subjects": [],
     "owner": "Haight, Iantha",
-    "updated": "2025-03-20 15:17:05",
+    "updated": "2026-06-16 18:03:11",
     "isLocalGuide": true
   },
   {
@@ -1846,7 +1926,7 @@
     "description": "Legal history resources on Mormon lawyers and the legal profession during the life of J. Reuben Clark Jr. (1871-1961).",
     "subjects": [],
     "owner": "Haight, Iantha",
-    "updated": "2025-03-13 21:02:43",
+    "updated": "2026-06-16 18:03:11",
     "isLocalGuide": true
   },
   {
@@ -1855,8 +1935,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1491628",
     "description": "LibGuide: Morocco",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 21:18:59",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-09 20:50:51",
     "isLocalGuide": true
   },
   {
@@ -1865,8 +1945,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1491638",
     "description": "Sources of Primary Law for Mozambique, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-13 19:00:55",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:08:57",
     "isLocalGuide": true
   },
   {
@@ -1875,8 +1955,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1492436",
     "description": "Sources of Primary Law for Myanmar, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 21:29:34",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-09 15:59:00",
     "isLocalGuide": true
   },
   {
@@ -1885,8 +1965,18 @@
     "url": "https://guides.law.byu.edu/c.php?g=1495465",
     "description": "Sources of Primary Law for Namibia, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-16 20:28:05",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-11-13 21:08:54",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1535442,
+    "name": "National Security Law",
+    "url": "https://guides.law.byu.edu/c.php?g=1535442",
+    "description": "LibGuide: National Security Law",
+    "subjects": [],
+    "owner": "Kellems, Kristen",
+    "updated": "2026-09-03 17:06:54",
     "isLocalGuide": true
   },
   {
@@ -1895,8 +1985,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1495477",
     "description": "Sources of Primary Law for Nauru, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-16 21:55:48",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:15:29",
     "isLocalGuide": true
   },
   {
@@ -1905,8 +1995,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1495542",
     "description": "Sources of Primary Law for Nepal, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-16 21:55:27",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-11-19 19:21:03",
     "isLocalGuide": true
   },
   {
@@ -1915,8 +2005,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1495693",
     "description": "Sources of Primary Law for the Netherlands, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-16 22:28:51",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-10-27 20:00:19",
     "isLocalGuide": true
   },
   {
@@ -1925,8 +2015,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1495787",
     "description": "Sources of Primary Law for Netherlands Antilles, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-20 17:37:59",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:58",
     "isLocalGuide": true
   },
   {
@@ -1935,8 +2025,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1495797",
     "description": "Sources of Primary Law for New Caledonia, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-20 18:40:16",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:58",
     "isLocalGuide": true
   },
   {
@@ -1945,8 +2035,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1495806",
     "description": "Sources of Primary Law for New Zealand, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 21:29:50",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-14 18:56:11",
     "isLocalGuide": true
   },
   {
@@ -1956,7 +2046,7 @@
     "description": "LibGuide: News (Legal)",
     "subjects": [],
     "owner": "Hickman Pierson, Annalee",
-    "updated": "2024-08-15 14:24:19",
+    "updated": "2026-10-15 20:35:16",
     "isLocalGuide": true
   },
   {
@@ -1965,8 +2055,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1498292",
     "description": "Sources of Primary Law for Nicaragua, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-22 18:34:13",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-11-23 16:15:35",
     "isLocalGuide": true
   },
   {
@@ -1975,8 +2065,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1498302",
     "description": "Sources of Primary Law for Niger, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-22 18:51:19",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:58",
     "isLocalGuide": true
   },
   {
@@ -1985,8 +2075,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1498370",
     "description": "Sources of Primary Law for Nigeria, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-22 21:04:38",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-11-23 16:30:47",
     "isLocalGuide": true
   },
   {
@@ -1995,8 +2085,18 @@
     "url": "https://guides.law.byu.edu/c.php?g=1498550",
     "description": "Sources of Primary Law for Niue, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-22 22:15:45",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:16:31",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1536375,
+    "name": "Non-Profit and Tax-Exempt Organizations",
+    "url": "https://guides.law.byu.edu/c.php?g=1536375",
+    "description": "LibGuide: Non-Profit and Tax-Exempt Organizations",
+    "subjects": [],
+    "owner": "Hickman Pierson, Annalee",
+    "updated": "2026-07-06 18:57:45",
     "isLocalGuide": true
   },
   {
@@ -2005,8 +2105,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1498554",
     "description": "Sources of Primary Law for Norfolk Island, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-23 18:43:29",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:17:22",
     "isLocalGuide": true
   },
   {
@@ -2015,8 +2115,18 @@
     "url": "https://guides.law.byu.edu/c.php?g=1498560",
     "description": "Sources of Primary Law for North Korea, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-23 19:25:44",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:59",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1484552,
+    "name": "North Macedonia",
+    "url": "https://guides.law.byu.edu/c.php?g=1484552",
+    "description": "Sources of Primary Law for Northern Macedonia, available to the general public.",
+    "subjects": [],
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-10 19:57:46",
     "isLocalGuide": true
   },
   {
@@ -2025,8 +2135,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1499049",
     "description": "Sources of Primary Law for Northern Mariana Islands, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-23 19:56:42",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:18:38",
     "isLocalGuide": true
   },
   {
@@ -2035,8 +2145,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1499059",
     "description": "Sources of Primary Law for Norway, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-27 16:46:44",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-15 21:00:31",
     "isLocalGuide": true
   },
   {
@@ -2045,8 +2155,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1499117",
     "description": "Sources of Primary Law for Oman, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-27 18:08:41",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:59",
     "isLocalGuide": true
   },
   {
@@ -2055,8 +2165,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1501267",
     "description": "Sources of Primary Law for Pakistan, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 21:30:16",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:19:59",
     "isLocalGuide": true
   },
   {
@@ -2065,18 +2175,28 @@
     "url": "https://guides.law.byu.edu/c.php?g=1501280",
     "description": "Sources of Primary Law for Palau, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-27 18:45:31",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-22 21:59:00",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1512261,
+    "name": "Palestine",
+    "url": "https://guides.law.byu.edu/c.php?g=1512261",
+    "description": "Sources of Primary Law for the Gaza Strip and West Bank, available to the general public.",
+    "subjects": [],
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-18 18:52:54",
     "isLocalGuide": true
   },
   {
     "id": 1502701,
     "name": "Panama",
     "url": "https://guides.law.byu.edu/c.php?g=1502701",
-    "description": "LibGuide: Panama",
+    "description": "Sources of Primary Law for Panama, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-27 22:02:59",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:21:24",
     "isLocalGuide": true
   },
   {
@@ -2085,8 +2205,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1503032",
     "description": "Sources of Primary Law for Papua New Guinea, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-29 16:47:47",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:21:46",
     "isLocalGuide": true
   },
   {
@@ -2095,8 +2215,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1503039",
     "description": "Sources of Primary Law for Paraguay, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-29 17:04:33",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-09 20:38:33",
     "isLocalGuide": true
   },
   {
@@ -2105,8 +2225,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=315271",
     "description": "Selected resources useful for general IP and Patent Law research.",
     "subjects": [],
-    "owner": "Assistants, Reference",
-    "updated": "2025-11-12 21:32:18",
+    "owner": "Brown, Melanie",
+    "updated": "2026-06-25 20:38:53",
     "isLocalGuide": true
   },
   {
@@ -2115,8 +2235,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1503399",
     "description": "Sources of Primary Law for Peru, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-29 17:28:37",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:23:41",
     "isLocalGuide": true
   },
   {
@@ -2125,8 +2245,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1503534",
     "description": "Sources of Primary Law for Philippines, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 21:31:59",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:24:02",
     "isLocalGuide": true
   },
   {
@@ -2135,8 +2255,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1503537",
     "description": "Sources of Primary Law for Poland, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-29 18:38:46",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-04 15:53:50",
     "isLocalGuide": true
   },
   {
@@ -2145,8 +2265,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1504138",
     "description": "Sources of Primary Law for Portugal, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-05 21:53:02",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:26:17",
     "isLocalGuide": true
   },
   {
@@ -2155,8 +2275,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1108985",
     "description": "A research guide to resources for professional responsibility.",
     "subjects": [],
-    "owner": "Staheli, Kory",
-    "updated": "2024-07-11 17:25:52",
+    "owner": "Brown, Melanie",
+    "updated": "2026-07-06 22:15:38",
     "isLocalGuide": true
   },
   {
@@ -2166,7 +2286,7 @@
     "description": "LibGuide: Property Law",
     "subjects": [],
     "owner": "Hickman Pierson, Annalee",
-    "updated": "2025-06-06 18:04:35",
+    "updated": "2026-06-16 18:03:11",
     "isLocalGuide": true
   },
   {
@@ -2175,8 +2295,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1504163",
     "description": "Sources of Primary Law for Puerto Rico, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-05 22:20:16",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:27:29",
     "isLocalGuide": true
   },
   {
@@ -2185,8 +2305,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1504169",
     "description": "Sources of Primary Law for Qatar, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 21:32:38",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:59",
     "isLocalGuide": true
   },
   {
@@ -2206,17 +2326,17 @@
     "description": "This guide supplements training for research assistants for law faculty.",
     "subjects": [],
     "owner": "Hickman Pierson, Annalee",
-    "updated": "2025-06-06 18:15:31",
+    "updated": "2026-10-15 20:35:16",
     "isLocalGuide": true
   },
   {
     "id": 1504214,
-    "name": "Reunion",
+    "name": "Réunion",
     "url": "https://guides.law.byu.edu/c.php?g=1504214",
     "description": "Sources of Primary Law for Reunion, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-11-26 02:17:09",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:59",
     "isLocalGuide": true
   },
   {
@@ -2225,8 +2345,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1504629",
     "description": "Sources of Primary Law for Romania, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-01 17:12:44",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:28:46",
     "isLocalGuide": true
   },
   {
@@ -2235,8 +2355,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1505853",
     "description": "Sources of Primary Law for Russia, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-08 18:29:22",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-10-27 16:25:22",
     "isLocalGuide": true
   },
   {
@@ -2245,8 +2365,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1505924",
     "description": "Sources of Primary Law for Rwanda, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-08 21:43:53",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:30:56",
     "isLocalGuide": true
   },
   {
@@ -2255,8 +2375,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1506118",
     "description": "Sources of Primary Law for Saint Kitts and Nevis, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-09 19:13:36",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-11 19:56:04",
     "isLocalGuide": true
   },
   {
@@ -2265,8 +2385,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1506272",
     "description": "Sources of Primary Law for Saint Lucia, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-10 16:30:52",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-11 19:56:04",
     "isLocalGuide": true
   },
   {
@@ -2275,8 +2395,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1506327",
     "description": "Sources of Primary Law for Saint Vincent and the Grenadines, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-10 20:05:12",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-11 19:56:04",
     "isLocalGuide": true
   },
   {
@@ -2285,8 +2405,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1506130",
     "description": "Sources of Primary Law for Samoa, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-09 19:34:56",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:31:14",
     "isLocalGuide": true
   },
   {
@@ -2295,8 +2415,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1506420",
     "description": "Sources of Primary Law for San Marino, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-10 20:36:18",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-08-31 19:41:06",
     "isLocalGuide": true
   },
   {
@@ -2305,8 +2425,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1506481",
     "description": "Sources of Primary Law for Sao Tome and Principe, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-11 01:45:08",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:59",
     "isLocalGuide": true
   },
   {
@@ -2315,8 +2435,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1506486",
     "description": "Sources of Primary Law for Saudi Arabia, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-11 16:38:48",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-10-20 17:25:53",
     "isLocalGuide": true
   },
   {
@@ -2326,7 +2446,7 @@
     "description": "A research guide for federal and state securities law",
     "subjects": [],
     "owner": "Haight, Iantha",
-    "updated": "2025-05-29 01:22:29",
+    "updated": "2026-10-05 20:20:44",
     "isLocalGuide": true
   },
   {
@@ -2335,8 +2455,18 @@
     "url": "https://guides.law.byu.edu/c.php?g=1506845",
     "description": "Sources of Primary Law for Senegal, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-12 21:02:09",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:33:00",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1535309,
+    "name": "Serbia",
+    "url": "https://guides.law.byu.edu/c.php?g=1535309",
+    "description": "Sources of Primary Law for Serbia, available to the general public",
+    "subjects": [],
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-10-22 18:54:30",
     "isLocalGuide": true
   },
   {
@@ -2355,8 +2485,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1506988",
     "description": "Sources of Primary Law for Seychelles, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-15 20:10:21",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:34:29",
     "isLocalGuide": true
   },
   {
@@ -2375,8 +2505,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1507028",
     "description": "Sources of Primary Law for Sierra Leone, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-15 21:24:20",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:34:53",
     "isLocalGuide": true
   },
   {
@@ -2395,8 +2525,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1507074",
     "description": "Sources of Primary Law for Singapore, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 21:32:23",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-08-31 20:03:22",
     "isLocalGuide": true
   },
   {
@@ -2415,8 +2545,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1507093",
     "description": "Sources of Primary Law for Slovakia, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-16 18:14:17",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:38:05",
     "isLocalGuide": true
   },
   {
@@ -2435,8 +2565,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1507654",
     "description": "Sources of Primary Law for Slovenia, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-18 23:45:53",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-11-19 19:42:51",
     "isLocalGuide": true
   },
   {
@@ -2446,7 +2576,7 @@
     "description": "Covers local and web-based databases and resources for statistical and factual research in the social sciences.",
     "subjects": [],
     "owner": "Hickman Pierson, Annalee",
-    "updated": "2025-06-06 18:28:29",
+    "updated": "2026-07-08 17:05:57",
     "isLocalGuide": true
   },
   {
@@ -2465,8 +2595,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1507745",
     "description": "Sources of Primary Law for Solomon Islands, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-19 17:02:38",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-01 17:14:11",
     "isLocalGuide": true
   },
   {
@@ -2485,8 +2615,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1507773",
     "description": "Sources of Primary Law for Somalia, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-20 17:06:05",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-08-31 19:44:18",
     "isLocalGuide": true
   },
   {
@@ -2505,8 +2635,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1507782",
     "description": "Sources of Primary Law for South Africa, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-19 17:50:57",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:41:25",
     "isLocalGuide": true
   },
   {
@@ -2525,8 +2655,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1507788",
     "description": "Sources of Primary Law for South Korea, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 21:31:40",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-03 17:27:46",
     "isLocalGuide": true
   },
   {
@@ -2545,8 +2675,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1507845",
     "description": "Sources of Primary Law for South Sudan, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-19 22:41:05",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:59",
     "isLocalGuide": true
   },
   {
@@ -2565,8 +2695,18 @@
     "url": "https://guides.law.byu.edu/c.php?g=1507935",
     "description": "Sources of Primary Law for Spain, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-22 18:44:49",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-04 15:58:42",
+    "isLocalGuide": true
+  },
+  {
+    "id": 1534336,
+    "name": "Sports Law",
+    "url": "https://guides.law.byu.edu/c.php?g=1534336",
+    "description": "LibGuide: Sports Law",
+    "subjects": [],
+    "owner": "Brown, Melanie",
+    "updated": "2026-07-06 22:16:07",
     "isLocalGuide": true
   },
   {
@@ -2585,18 +2725,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1507937",
     "description": "Sources of Primary Law for Sri Lanka, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-05 21:47:52",
-    "isLocalGuide": true
-  },
-  {
-    "id": 315313,
-    "name": "State and Local Government",
-    "url": "https://guides.law.byu.edu/c.php?g=315313",
-    "description": "LibGuide: State and Local Government",
-    "subjects": [],
-    "owner": "Haight, Iantha",
-    "updated": "2025-12-09 18:26:00",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-08-31 20:10:26",
     "isLocalGuide": true
   },
   {
@@ -2606,7 +2736,7 @@
     "description": "Including materials available at the library and websites you can use anywhere",
     "subjects": [],
     "owner": "Haight, Iantha",
-    "updated": "2022-01-27 16:12:15",
+    "updated": "2026-08-31 19:44:35",
     "isLocalGuide": true
   },
   {
@@ -2635,8 +2765,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1508192",
     "description": "Sources of Primary Law for Sudan, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-29 16:28:15",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:42:44",
     "isLocalGuide": true
   },
   {
@@ -2655,8 +2785,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1508328",
     "description": "Sources of Primary Law for Suriname, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2025-12-31 21:39:31",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:43:40",
     "isLocalGuide": true
   },
   {
@@ -2675,8 +2805,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1508368",
     "description": "Sources of Primary Law for Sweden, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-02 19:34:58",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-04 15:55:37",
     "isLocalGuide": true
   },
   {
@@ -2695,8 +2825,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1508374",
     "description": "Sources of Primary Law for Switzerland, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 20:59:50",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-10-20 18:10:39",
     "isLocalGuide": true
   },
   {
@@ -2715,8 +2845,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1508803",
     "description": "Sources of Primary Law for Syria, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-07 21:04:23",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:47:57",
     "isLocalGuide": true
   },
   {
@@ -2735,8 +2865,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1509004",
     "description": "Sources of Primary Law for Taiwan, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 21:33:07",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 19:18:21",
     "isLocalGuide": true
   },
   {
@@ -2755,8 +2885,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1509026",
     "description": "Sources of Primary Law for Tajikistan, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-07 22:24:58",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:59",
     "isLocalGuide": true
   },
   {
@@ -2765,8 +2895,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1484504",
     "description": "Sources of Primary Law for Tanzania, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-27 22:59:03",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-02 14:52:54",
     "isLocalGuide": true
   },
   {
@@ -2776,7 +2906,7 @@
     "description": "LibGuide: Taxation Law",
     "subjects": [],
     "owner": "Hickman Pierson, Annalee",
-    "updated": "2025-10-06 15:15:08",
+    "updated": "2026-10-07 18:37:07",
     "isLocalGuide": true
   },
   {
@@ -2786,7 +2916,7 @@
     "description": "LibGuide: Technology Law",
     "subjects": [],
     "owner": "Hafen, Nick",
-    "updated": "2024-06-07 21:05:45",
+    "updated": "2026-06-16 18:03:12",
     "isLocalGuide": true
   },
   {
@@ -2805,8 +2935,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1509035",
     "description": "Sources of Primary Law for Thailand, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 21:33:37",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-09 20:53:23",
     "isLocalGuide": true
   },
   {
@@ -2825,18 +2955,18 @@
     "url": "https://guides.law.byu.edu/c.php?g=1509191",
     "description": "Sources of Primary Law for The Bahamas, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-08 21:54:30",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 19:02:28",
     "isLocalGuide": true
   },
   {
     "id": 1339449,
     "name": "The Bluebook",
     "url": "https://guides.law.byu.edu/c.php?g=1339449",
-    "description": "This research guide helps law review students and students writing academic papers for law school with The Bluebook.",
+    "description": "This research guide helps law review students and students writing academic papers for law school with 𝘛𝘩𝘦 𝘉𝘭𝘶𝘦𝘣𝘰𝘰𝘬.",
     "subjects": [],
     "owner": "Hickman Pierson, Annalee",
-    "updated": "2023-08-15 17:37:43",
+    "updated": "2026-10-05 19:36:11",
     "isLocalGuide": true
   },
   {
@@ -2855,8 +2985,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1509406",
     "description": "Sources of Primary Law for Tibet, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-05 21:47:52",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:59",
     "isLocalGuide": true
   },
   {
@@ -2875,8 +3005,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1509838",
     "description": "Sources of Primary Law for Togo, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-12 22:37:32",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:59",
     "isLocalGuide": true
   },
   {
@@ -2886,7 +3016,7 @@
     "description": "Sources of Primary Law for Tonga, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2025-06-06 16:55:54",
+    "updated": "2026-07-27 20:48:52",
     "isLocalGuide": true
   },
   {
@@ -2895,8 +3025,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=315319",
     "description": "Selected resources useful for general IP and Trademark Law research.",
     "subjects": [],
-    "owner": "Assistants, Reference",
-    "updated": "2025-11-12 21:33:54",
+    "owner": "Brown, Melanie",
+    "updated": "2026-06-25 20:39:48",
     "isLocalGuide": true
   },
   {
@@ -2915,8 +3045,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1509841",
     "description": "Sources of Primary Law for Trinidad and Tobago, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-12 23:52:04",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:49:08",
     "isLocalGuide": true
   },
   {
@@ -2935,8 +3065,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1509898",
     "description": "Sources of Primary Law for Tunisia, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 21:17:28",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:49:53",
     "isLocalGuide": true
   },
   {
@@ -2955,8 +3085,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1509931",
     "description": "Sources of Primary Law for Turkey, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-13 18:28:07",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-10-20 18:29:53",
     "isLocalGuide": true
   },
   {
@@ -2975,8 +3105,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1510706",
     "description": "Sources of Primary Law for Turkmenistan, available to the general public.",
     "subjects": [],
-    "owner": "Roberts, Talmage",
-    "updated": "2026-01-16 21:56:13",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-15 18:39:36",
     "isLocalGuide": true
   },
   {
@@ -2995,8 +3125,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1510843",
     "description": "Sources of Primary Law for Tuvalu, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-17 20:42:10",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:51:36",
     "isLocalGuide": true
   },
   {
@@ -3006,7 +3136,7 @@
     "description": "LibGuide: U.S. Government",
     "subjects": [],
     "owner": "Haight, Iantha",
-    "updated": "2024-06-05 21:47:00",
+    "updated": "2026-07-08 17:05:57",
     "isLocalGuide": true
   },
   {
@@ -3016,7 +3146,7 @@
     "description": "LibGuide: U.S. Supreme Court",
     "subjects": [],
     "owner": "Hickman Pierson, Annalee",
-    "updated": "2024-06-06 15:29:51",
+    "updated": "2026-07-06 19:03:00",
     "isLocalGuide": true
   },
   {
@@ -3035,8 +3165,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1511024",
     "description": "Sources of Primary Law for Uganda, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-20 17:02:56",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:51:52",
     "isLocalGuide": true
   },
   {
@@ -3055,8 +3185,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1511043",
     "description": "Sources of Primary Law for Ukraine, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-20 18:18:54",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-04 16:02:16",
     "isLocalGuide": true
   },
   {
@@ -3065,18 +3195,18 @@
     "url": "https://guides.law.byu.edu/c.php?g=1502670",
     "description": "Sources of Primary Law for United Arab Emirates, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 21:33:57",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:59",
     "isLocalGuide": true
   },
   {
     "id": 1502688,
     "name": "United Kingdom",
     "url": "https://guides.law.byu.edu/c.php?g=1502688",
-    "description": "LibGuide: United Kingdom",
+    "description": "Sources of Primary Law for the United Kingdom, available to the general public.",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-21 20:14:08",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-10-23 19:55:52",
     "isLocalGuide": true
   },
   {
@@ -3095,8 +3225,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1511467",
     "description": "Sources of Primary Law for United States of America, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-21 20:38:17",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-10-27 19:58:50",
     "isLocalGuide": true
   },
   {
@@ -3115,8 +3245,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1511482",
     "description": "Sources of Primary Law for Uruguay, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-21 20:54:02",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:53:53",
     "isLocalGuide": true
   },
   {
@@ -3125,8 +3255,18 @@
     "url": "https://guides.law.byu.edu/c.php?g=315317",
     "description": "LibGuide: Utah Law",
     "subjects": [],
-    "owner": "Nevers, Shawn",
-    "updated": "2024-10-11 23:16:42",
+    "owner": "Haight, Iantha",
+    "updated": "2026-06-16 18:03:13",
+    "isLocalGuide": true
+  },
+  {
+    "id": 315313,
+    "name": "Utah State and Local Government",
+    "url": "https://guides.law.byu.edu/c.php?g=315313",
+    "description": "LibGuide: Utah State and Local Government",
+    "subjects": [],
+    "owner": "Haight, Iantha",
+    "updated": "2026-06-16 18:03:12",
     "isLocalGuide": true
   },
   {
@@ -3145,8 +3285,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1511925",
     "description": "Sources of Primary Law for Uzbekistan, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-10 21:27:09",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:55:13",
     "isLocalGuide": true
   },
   {
@@ -3165,8 +3305,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1512054",
     "description": "Sources of Primary Law for Vanuatu, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-24 20:23:05",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:55:32",
     "isLocalGuide": true
   },
   {
@@ -3185,8 +3325,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1512064",
     "description": "Sources of Primary Law for Venezuela, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-25 02:14:49",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-09-15 20:39:35",
     "isLocalGuide": true
   },
   {
@@ -3196,7 +3336,7 @@
     "description": "Sources of Primary Law for Vietnam, available to the general public.",
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-02-10 21:34:10",
+    "updated": "2026-09-11 19:59:21",
     "isLocalGuide": true
   },
   {
@@ -3215,8 +3355,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1512235",
     "description": "Sources of Primary Law for Wallis and Futuna, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-26 20:02:19",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:59",
     "isLocalGuide": true
   },
   {
@@ -3225,8 +3365,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1108928",
     "description": "A research guide to resources for water law.",
     "subjects": [],
-    "owner": "Staheli, Kory",
-    "updated": "2024-07-11 18:48:31",
+    "owner": "Brown, Melanie",
+    "updated": "2026-07-06 22:16:43",
     "isLocalGuide": true
   },
   {
@@ -3237,16 +3377,6 @@
     "subjects": [],
     "owner": "(FCIL Librarian), Kristen Clarke Kellems",
     "updated": "2025-06-06 17:06:58",
-    "isLocalGuide": true
-  },
-  {
-    "id": 1512261,
-    "name": "West Bank",
-    "url": "https://guides.law.byu.edu/c.php?g=1512261",
-    "description": "Sources of Primary Law for West Bank, available to the general public.\r\n",
-    "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-26 21:51:25",
     "isLocalGuide": true
   },
   {
@@ -3265,8 +3395,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1512278",
     "description": "Sources of Primary Law for Western Sahara, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-26 23:45:57",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-06 18:53:59",
     "isLocalGuide": true
   },
   {
@@ -3275,8 +3405,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1115192",
     "description": "A research guide to resources for wills, trusts, and estates.",
     "subjects": [],
-    "owner": "Staheli, Kory",
-    "updated": "2024-07-11 19:09:50",
+    "owner": "Brown, Melanie",
+    "updated": "2026-07-06 22:17:27",
     "isLocalGuide": true
   },
   {
@@ -3286,7 +3416,7 @@
     "description": "Academic legal writing is different from regular, or practitioner, legal writing. This guide was created as a resource to help law students learn the nuances of academic writing and to assist with their Substantial Writing and other papers for law school ",
     "subjects": [],
     "owner": "Hickman Pierson, Annalee",
-    "updated": "2025-06-06 18:55:25",
+    "updated": "2026-05-15 19:03:07",
     "isLocalGuide": true
   },
   {
@@ -3305,8 +3435,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1512370",
     "description": "Sources of Primary Law for Yemen, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-27 18:23:58",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 20:59:31",
     "isLocalGuide": true
   },
   {
@@ -3325,8 +3455,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1512431",
     "description": "Sources of Primary Law for Yugoslavia, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-01-27 20:34:21",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 21:00:26",
     "isLocalGuide": true
   },
   {
@@ -3345,8 +3475,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1514141",
     "description": "Sources of Primary Law for Zambia, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-04 20:58:37",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 21:00:46",
     "isLocalGuide": true
   },
   {
@@ -3365,8 +3495,8 @@
     "url": "https://guides.law.byu.edu/c.php?g=1514153",
     "description": "Sources of Primary Law for Zimbabwe, available to the general public.\r\n",
     "subjects": [],
-    "owner": "Fellows, Alyssa",
-    "updated": "2026-02-04 23:24:55",
+    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
+    "updated": "2026-07-27 21:01:46",
     "isLocalGuide": true
   }
 ]

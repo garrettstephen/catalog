@@ -7,18 +7,18 @@
   {
     "name": "ABI/INFORM (ProQuest)",
     "url": "https://dbs.lib.byu.edu/abi-inform-1",
-    "description": "For business and industry research. ABI/INFORM provides coverage of hundreds of periodicals including The Economist and The Wall Street Journal (1984-present). It also has market and industry reports, business cases, and conference proceedi"
+    "description": "For business and industry research. ABI/INFORM provides coverage of hundreds of periodicals including The Economist and The Wall Street Journal (1984-present). It also has market and industry reports, business cases, and conference proceedings."
   },
   {
     "name": "Academic Search Ultimate (EBSCO)",
     "url": "http://dbs.lib.byu.edu/premier-ebsco",
-    "description": "A multi-disciplinary database providing full text for more than 4,500 journals, including full text for more than 3,700 peer-reviewed titles. PDF backfiles to 1975 or further are available for well over one hundred journals, and searchable"
+    "description": "A multi-disciplinary database providing full text for more than 4,500 journals, including full text for more than 3,700 peer-reviewed titles. PDF backfiles to 1975 or further are available for well over one hundred journals, and searchable cited references are provided for more than 1,000 titles."
   },
   {
     "name": "AccessLex Law School Scholarship Databank - Writing Competitions",
     "url": "https://www.accesslex.org/scholarship/writing-competitions",
     "description": "This website contains information about legal writing contests open to law students.",
-    "aliases": [
+    "subjects": [
       "Directories",
       "Legal Research and Writing"
     ]
@@ -31,11 +31,11 @@
   {
     "name": "AILALink",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://ailalink.aila.org/",
-    "description": "AILALink is an online research database created an maintained by the American Immigration Lawyers Association (AILA) and designed specifically for legal professionals who need quick access to reliable and up-to-date immigration law informat"
+    "description": "AILALink is an online research database created an maintained by the American Immigration Lawyers Association (AILA) and designed specifically for legal professionals who need quick access to reliable and up-to-date immigration law information and guidance. AILALink provides fully searchable access to the resources essential for practicing immigration law."
   },
   {
     "name": "Almanac of the Federal Judiciary",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=http://almanacofthefederaljudiciary.com",
+    "url": "https://almanacofthefederaljudiciary.com",
     "description": "Directory of federal judges with biographical information."
   },
   {
@@ -46,20 +46,20 @@
   {
     "name": "American Indians and the American West 1809-1971",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://hv.proquest.com/historyvault/hv.jsp?pageid=advanced_ui&module=7410",
-    "description": "Documents from the U.S. National archives and other repositories focusing on interactions between Native peoples, the federal government, and white settlers, along with records from the Bureau of Indian Affairs and Major Council Meetings of",
-    "aliases": [
+    "description": "Documents from the U.S. National archives and other repositories focusing on interactions between Native peoples, the federal government, and white settlers, along with records from the Bureau of Indian Affairs and Major Council Meetings of American Indian Tribes.",
+    "subjects": [
       "Indian Law"
     ]
   },
   {
     "name": "APA PsycInfo (EBSCO)",
     "url": "https://dbs.lib.byu.edu/psycinfo",
-    "description": "Index of over one million journal articles, book chapters, books, and dissertations from over 50 countries in the field of psychology and the psychological aspects of related disciplines, such as medicine, psychiatry, nursing, sociology, ed"
+    "description": "Index of over one million journal articles, book chapters, books, and dissertations from over 50 countries in the field of psychology and the psychological aspects of related disciplines, such as medicine, psychiatry, nursing, sociology, education, pharmacology, physiology, linguistics, anthropology, business, and law."
   },
   {
     "name": "Aspen Learning Library",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://aspenlearninglibrary.com",
-    "description": "Ebook versions of popular law school study aids, including the Examples & Explanations series, Emmanuel CrunchTime, Glannon Guides, and Friedman's Practice Series. BYU Law School students and alumni who have BYU Law email addresses can crea"
+    "description": "Ebook versions of popular law school study aids, including the Examples & Explanations series, Emmanuel CrunchTime, Glannon Guides, and Friedman's Practice Series. BYU Law School students and alumni who have BYU Law email addresses can create individual accounts, which they can use to take, save, and share notes within the ebooks."
   },
   {
     "name": "Atla Religion Database (EBSCO)",
@@ -69,30 +69,30 @@
   {
     "name": "Atlantic, The",
     "url": "https://accounts.theatlantic.com/institutional-login/?redirect=%2Faccounts%2Fdetails%2F",
-    "description": "Access instructions: Click \\\"Sign In,\\\" then \\\"Sign in through your institution\\\" at the bottom of the box. Type BYU and select \\\"BYU Law School.\\\" Log in with your BYU Law School Okta credentials. The Atlantic is a magazine with stories and comm"
+    "description": "Access instructions: Click \"Sign In,\" then \"Sign in through your institution\" at the bottom of the box. Type BYU and select \"BYU Law School.\" Log in with your BYU Law School Okta credentials. The Atlantic is a magazine with stories and commentary on a wide range of topics including politics, current events, literature, and culture."
   },
   {
     "name": "AudioCaseFiles",
     "url": "https://courtroomcast.lexisnexis.com/acf_product",
-    "description": "AudioCaseFiles offers downloadable MP3 files of prominent cases from law school courses. Users may search by course or casebook. To create an account with your law school email address, click \\\"register.\\\""
+    "description": "AudioCaseFiles offers downloadable MP3 files of prominent cases from law school courses. Users may search by course or casebook. To create an account with your law school email address, click \"register.\""
   },
   {
     "name": "Bankruptcy Data",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://app.bankruptcydata.com/home",
-    "description": "A database of PACER filings and other bankruptcy information for companies that goes back to the 1980s with lots of data analysis tools and extra features. If you are part of the law community and interested in using Bankruptcy Data for lar",
-    "aliases": [
+    "description": "A database of PACER filings and other bankruptcy information for companies that goes back to the 1980s with lots of data analysis tools and extra features. If you are part of the law community and interested in using Bankruptcy Data for large data downloads, email haighti@law.byu.edu.",
+    "subjects": [
       "Bankruptcy Law"
     ]
   },
   {
     "name": "Bloomberg Law",
     "url": "http://www.bloomberglaw.com/",
-    "description": "BYU Law students and faculty can register for a password here. https://www.bloomberglaw.com/activate"
+    "description": "BYU Law students and faculty can register for a password here: https://www.bloomberglaw.com/activate. Once your account has been activated, you can use the same credentials to access Bloomberg.com. If you continue to see a paywall at Bloomberg.com, you may need to reset your account by signing out of both Bloomberg services, and then signing back into Bloomberg Law (bloomberglaw.com) first, followed by bloomberg.com (using the same login and password for both)."
   },
   {
     "name": "Bloomberg Law News",
     "url": "https://www.bloomberglaw.com/product/blaw/bloomberglawnews",
-    "description": "Broad coverage of U.S. and global legal news organized by topics ranging from banking law to IP, and environmental & energy law to securities."
+    "description": "Broad coverage of U.S. and global legal news organized by topics ranging from banking law to IP, and environmental & energy law to securities. BYU Law students and faculty can register for a password here: https://www.bloomberglaw.com/activate. Once your account is activated, you can also use it to access news at bloomberg.com. If you continue to see a paywall at bloomberg.com, try signing out of both Bloomberg services, then sign back into bloomberglaw.com, followed by bloomberg.com."
   },
   {
     "name": "Bloomberg Tax",
@@ -100,9 +100,14 @@
     "description": "Excellent resource for tax attorneys with access to primary and secondary sources for federal, state, international, and payroll tax law topics. Includes BNA's Tax Management Portfolios."
   },
   {
+    "name": "Bloomberg.com",
+    "url": "https://www.bloomberg.com/",
+    "description": "Business and financial news and data. BYU Law students and faculty can access Bloomberg.com through a Bloomberg Law account, available at https://www.bloomberglaw.com/activate. Once your Bloomberg Law account is active, use the same credentials to log into bloomberg.com."
+  },
+  {
     "name": "Border and Migration Studies Online (Alexander Street)",
     "url": "https://search.alexanderstreet.com/bord",
-    "description": "A diverse collection of resources, including maps, manuscripts, letters, videos, books, and related web resources organized by geographical border areas such as the Middle East, the European Union, the Mexico/U.S. border, and more. Research"
+    "description": "A diverse collection of resources, including maps, manuscripts, letters, videos, books, and related web resources organized by geographical border areas such as the Middle East, the European Union, the Mexico/U.S. border, and more. Researchers can also browse by themes such as \"border and gender,\" \"human trafficking,\" and \"maritime borders.\" Many additional filters are available, such as \"person discussed.\" Use the \"discipline perspective\" filter to filter for law-related resources."
   },
   {
     "name": "Business Source Ultimate (EBSCO)",
@@ -115,9 +120,14 @@
     "description": "Over 1,000 interactive tutorials for law students. Registration requires an authorization code; contact Iantha Haight."
   },
   {
+    "name": "CCH AnswerConnect",
+    "url": "https://dbs.lib.byu.edu/cchinternet",
+    "description": "Federal, state, and international tax law, with special sections for accounting and audit, financial and estate planning, and health care compliance and reimbursement. This database is known for the Standard Federal Tax Reporter state tax reporters that combine tax codes with expert commentary and forms, and the U.S. Master Tax Guide."
+  },
+  {
     "name": "Cheetah (Now VitalLaw)",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://my.vitallaw.com",
-    "description": "Primary and secondary sources including treatises, cases, statutes, regulations, and chart builders on a variety of topics including federal and state securities law, litigation, transportation, and more. Formerly known as Cheetah. From pub"
+    "description": "Primary and secondary sources including treatises, cases, statutes, regulations, and chart builders on a variety of topics including federal and state securities law, litigation, transportation, and more. Formerly known as Cheetah. From publisher Wolters Kluwer."
   },
   {
     "name": "Chicago Manual of Style Online",
@@ -130,13 +140,21 @@
     "description": "The Chronicle of Higher Education is a news and job-information source for college and university faculty members, administrators, and staff."
   },
   {
+    "name": "Clean Air Act Amendments of 1990: Reduction of Acid Rain, Urban Air Pollution, and Environmental Policy",
+    "url": "https://login.byulaw.idm.oclc.org/login?url=https://link.gale.com/apps/collection/3TQD/GDSC?u=byu_hunter&sid=GDSC",
+    "description": "Digital images of documents related to the 1990 passage of the Clean Air Act Amendments and other environmental issues. Included documents range from 1989-1991 and also relate to wetlands and endangered species.",
+    "subjects": [
+      "Environment Law"
+    ]
+  },
+  {
     "name": "Climatewire (Politico/E&E News)",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=https://subscriber.politicopro.com/eenews/pub/climatewire",
+    "url": "https://login.byulaw.idm.oclc.org/login?url=https://subscriber.politicopro.com/eenews/pub/climatewire ",
     "description": "Climatewire is a news publication focusing on climate change issues globally."
   },
   {
     "name": "Cold War Intelligence (Brill)",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=https://primarysources.brillonline.com/browse/cold-war-intelligence",
+    "url": "https://www.degruyterbrill.com/database/cwio/html",
     "description": "Collection of over 2,300 formerly classified U.S. government documents related to U.S. intelligence community efforts to spy on the Soviet Union during the Cold War. Most documents are from 1945-1991."
   },
   {
@@ -147,7 +165,12 @@
   {
     "name": "Courtroom Cast",
     "url": "http://courtroomcast.lexisnexis.com/",
-    "description": "Listen to assigned cases. See real courtroom video. Watch video clips and learn key litigation skills. To create an account with your law school email address, click \\\"register.\\\""
+    "description": "Listen to assigned cases. See real courtroom video. Watch video clips and learn key litigation skills. To create an account with your law school email address, click \"register.\""
+  },
+  {
+    "name": "Courtroom View Network (CVN)",
+    "url": "https://lawschool.cvn.com",
+    "description": "Listen to assigned cases. See real courtroom video. Watch video clips and learn key litigation skills. To create an account with your law school email address, go to https://lawschool.cvn.com/register."
   },
   {
     "name": "CQ Magazine",
@@ -157,12 +180,12 @@
   {
     "name": "CQ Researcher",
     "url": "https://dbs.lib.byu.edu/cq-researcher",
-    "description": "Analysis of a single \\\"hot\\\" issue in the news in depth each week. Topics include the environment, health, education, and science and technology. Reports go back to 1923."
+    "description": "Analysis of a single \"hot\" issue in the news in depth each week. Topics include the environment, health, education, and science and technology. Reports go back to 1923."
   },
   {
     "name": "Data and Statistics (USA.gov)",
     "url": "https://www.usa.gov/statistics",
-    "description": "This resource provides information about data and statistics available for free from the United States federal government. The focus is on U.S. Census data and links to the most popular data sets. This Web site also provides links to data s"
+    "description": "This resource provides information about data and statistics available for free from the United States federal government. The focus is on U.S. Census data and links to the most popular data sets. This Web site also provides links to data sets created and published by other U.S. federal agencies."
   },
   {
     "name": "Dennis Sears Collection (International Law)",
@@ -178,7 +201,7 @@
     "name": "Documentary History of the Ratification of the Constitution",
     "url": "https://login.byulaw.idm.oclc.org/login?url=http://rotunda.upress.virginia.edu/founders/RNCN",
     "description": "Traces the Constitution’s progress through each of the thirteen states’ conventions with convention debates, newspaper articles, speeches, letters, and more.",
-    "aliases": [
+    "subjects": [
       "Constitutional Law",
       "Legal History"
     ]
@@ -191,12 +214,17 @@
   {
     "name": "Early American Newspapers, 1830-1869 (Readex/Newsbank)",
     "url": "https://infoweb.newsbank.com/apps/readex/welcome?p=EANX",
-    "description": "Historical newspapers from the United States, covering the years 1830-1869. Click \\\"Browse Publications\\\" to view available newspapers in the collection."
+    "description": "Historical newspapers from the United States, covering the years 1830-1869. Click \"Browse Publications\" to view available newspapers in the collection."
   },
   {
     "name": "Early American Newspapers, Series 18: Racial Awakening in the Northeast, 1825-1879",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://infoweb.newsbank.com/apps/readex/welcome?p=EANX",
     "description": "This databases contains more than 100 newspapers printed in New England spanning the years 1825-1879 and shaping the national discourse on abolishing slavery and extending civil rights."
+  },
+  {
+    "name": "EBC Reader",
+    "url": "https://login.byulaw.idm.oclc.org/login?url=https://www.ebcreader.com",
+    "description": "Click \"Login\" then \"Login as BYU Law Library.\" Based in India, EBC Reader publishes e-books on legal and business topics with a special focus on India and Southeast Asia."
   },
   {
     "name": "EconLit (EBSCO)",
@@ -206,12 +234,17 @@
   {
     "name": "Economist, The",
     "url": "https://www.economist.com",
-    "description": "The digital version of the weekly magazine discussing current events, international business, politics, and culture. Podcasts and email newsletters are included with our subscription. Law school students and employees can register for an ac"
+    "description": "The digital version of the weekly magazine discussing current events, international business, politics, and culture. Podcasts and email newsletters are included with our subscription. Law school students and employees can register for an account with their law school email address at https://myaccount.economist.com/s/login/SelfRegister."
+  },
+  {
+    "name": "Elgar Advanced Introductions: Law",
+    "url": "https://www.advancedintros.com",
+    "description": "Advanced Introductions provide a brief but in-depth introduction to areas of law. They are very useful for the early stages of researching a paper and include citations. International and comparative law are well represented, but U.S. law topics are included as well. Examples of topics include: U.S. Criminal Procedure, International Tax Law, Empirical Legal Research, Privacy Law, Human Dignity and Law, Space Law, Children's Rights, and many more."
   },
   {
     "name": "Elgar Encyclopedia of Comparative Law",
     "url": "https://login.byulaw.idm.oclc.org/login?url=http://www.elgaronline.com/display/book/9781839105609/9781839105609.xml",
-    "description": "This encyclopedia published in December 2023 contains over 225 entries written by more than 260 experts from 50 countries on topics ranging from abortion, to privacy and cybersecurity, to Russian law. This encyclopedia is a great starting p"
+    "description": "This encyclopedia published in December 2023 contains over 225 entries written by more than 260 experts from 50 countries on topics ranging from abortion, to privacy and cybersecurity, to Russian law. This encyclopedia is a great starting place for foreign and international legal research projects."
   },
   {
     "name": "Elgar Encyclopedia of Environmental Law",
@@ -245,7 +278,7 @@
   },
   {
     "name": "Encyclopedia of Law and Religion (Brill)",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=https://referenceworks.brillonline.com/browse/encyclopedia-of-law-and-religion",
+    "url": "https://referenceworks.brill.com/browse/encyclopedia-of-law-and-religion",
     "description": "Entries are organized by country and discuss the position of religion in the nation's legal system, the legal status of religious communities, religious laws, and more."
   },
   {
@@ -261,12 +294,7 @@
   {
     "name": "Factiva",
     "url": "http://dbs.lib.byu.edu/factiva",
-    "description": "Global news and business information including Dow Jones and Reuters newswires, The Wall Street Journal, and thousands of other national and international newspapers in multiple languages. Also provides financial market data and company inf"
-  },
-  {
-    "name": "Fastcase",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=https://apps.fastcase.com/PartnerBenefits/?IPKey=SJBO7PtVOCLZCXe3yKgaY5lJipkQjDHg4WgA654sVYnH9XBcOo6FMXPnyLojhiXuQVBLHNHnHlGb2fNrMednKVeTsIlA1y5kLm%2fEDssplx0r3SWeWUwCQItwKyPC527T&LogoutUrl=http://www.byu.edu",
-    "description": "Fastcase is a low-cost alternative to Westlaw and LexisNexis. This legal research system provides access to federal and state case law, statutes, regulations, court rules and constitutions. Several state bar associations offer Fastcase free"
+    "description": "Global news and business information including Dow Jones and Reuters newswires, The Wall Street Journal, and thousands of other national and international newspapers in multiple languages. Also provides financial market data and company information."
   },
   {
     "name": "Financial Times (UK)",
@@ -284,9 +312,14 @@
     "description": "A collection of information on international law."
   },
   {
+    "name": "Foreign Law Guide",
+    "url": "https://referenceworks.brill.com/display/db/flg",
+    "description": "Information about the laws and legal resources of the nations of the world, organized by country. Includes links to legal websites for each country."
+  },
+  {
     "name": "Foundation for Natural Resources and Energy Law (FNREL)",
     "url": "https://byulaw.idm.oclc.org/login?url=https://apps.fastcase.com/PartnerBenefits/?CompanyUID=4bfc5468-0c9e-4664-b042-a5b7f062b7f2&Username=BRIGHAMYOUNGDefaultUser&Firstname=Brigham%20Young&Lastname=University&LogoutURL=http%3a%2f%2fwww.byu.edu",
-    "description": "Formerly known as the Rocky Mountain Mineral Law Foundation, the Foundation for Natural Resources and Energy Law (FNREL) is a collection of annual institute proceedings and journal articles hosted on the Fastcase database. To locate the mat"
+    "description": "Formerly known as the Rocky Mountain Mineral Law Foundation, the Foundation for Natural Resources and Energy Law (FNREL) is a collection of annual institute proceedings and journal articles hosted on the Fastcase database. To locate the materials, click the blue browse button on the Fastcase homepage, then look under Secondary Sources, then Commentary."
   },
   {
     "name": "Gale Encyclopedia of American Law, 3rd ed.",
@@ -299,18 +332,13 @@
     "description": "An index of articles in hundreds of law reviews, legal newspapers, and bar association journals in the U.S. and abroad since 1980. Search by subject or keyword."
   },
   {
-    "name": "GLIN (Global Legal Information Network)",
-    "url": "http://www.glinf.org/",
-    "description": "Database of laws, regulations, judicial decisions, and other complementary legal sources contributed by governmental agencies and international organizations."
-  },
-  {
     "name": "Global Newsstream (ProQuest)",
     "url": "http://dbs.lib.byu.edu/newspapers",
     "description": "Access to major global news sources with coverage extending back to the 1980s."
   },
   {
-    "name": "Global-Regulation",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=http://www.global-regulation.com/search.php?open",
+    "name": "Global-Regulation (now Regnet.Ai)",
+    "url": "https://regnet.ai/",
     "description": "Search millions of laws from 103 countries."
   },
   {
@@ -319,19 +347,29 @@
     "description": "Free database of journal articles, books, and reports about the environment."
   },
   {
+    "name": "Greenwire (Politico Pro Energy News)",
+    "url": "https://login.byulaw.idm.oclc.org/login?url=https://subscriber.politicopro.com/policy/energy",
+    "description": "News coverage of environmental issues including energy, natural resources, endangered species, and government regulation."
+  },
+  {
     "name": "Greenwire (Politico/E&E News)",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=https://subscriber.politicopro.com/eenews/pub/greenwire",
+    "url": "https://login.byulaw.idm.oclc.org/login?url=https://subscriber.politicopro.com/eenews/pub/greenwire ",
     "description": "News coverage of environmental issues including energy, natural resources, endangered species, and government regulation."
   },
   {
     "name": "Grotius Collection Online: Printed Works",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=https://primarysources.brillonline.com/browse/grotius-collection-online-printed-works",
+    "url": "https://www.degruyterbrill.com/database/gro/html",
     "description": "Digital access to 267 works published between 1609-1941 by and about Hugo Grotius, the founder of international law."
   },
   {
     "name": "HeinOnline",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://heinonline.org/HOL/Welcome",
-    "description": "Large database of legal materials. HeinOnline is known for its extensive collection of law journals, but it also contains many primary law and legislative history sources such as state and federal session laws, the United States Code, Supre"
+    "description": "Large database of legal materials. HeinOnline is known for its extensive collection of law journals, but it also contains many primary law and legislative history sources such as state and federal session laws, the United States Code, Supreme Court opinions and the U.S. Serial Set, and world constitutions. HeinOnline also contains many specialized collections, including collections focused on capital punishment, immigration law, the history of international law, and gun legislation and regulation in America."
+  },
+  {
+    "name": "Human Rights Documents Online",
+    "url": "https://www.degruyterbrill.com/database/hrdo/html",
+    "description": "From the publisher: Human Rights Documents Online is the largest online database on international human rights issues with almost 70,000 documents from nearly 700 nongovernmental human rights organizations (NGOs) worldwide, collected since 1980 by Human Rights Internet. A unique collection of “grey literature” material from small and large organizations working globally and locally, Human Rights Documents Online is an indispensable research tool for all concerned with human rights issues."
   },
   {
     "name": "Human Rights Studies Online (Alexander Street)",
@@ -341,8 +379,8 @@
   {
     "name": "ICLR (Law Reports of England and Wales)",
     "url": "https://login.byulaw.idm.oclc.org/login?url=http://www.iclr.co.uk/",
-    "description": "Case law from England and Wales dating back to 1865 and case reports from The Court of Justice of the European Union. The Incorporated Council of Law Reporting for England and Wales (ICLR) is the publisher of the official series of The Law",
-    "aliases": [
+    "description": "Case law from England and Wales dating back to 1865 and case reports from The Court of Justice of the European Union. The Incorporated Council of Law Reporting for England and Wales (ICLR) is the publisher of the official series of The Law Reports for the Superior and Appellate Courts and The Weekly Law Reports for England and Wales.",
+    "subjects": [
       "FCIL European Union",
       "FCIL United Kingdom"
     ]
@@ -351,7 +389,7 @@
     "name": "Immigration Records of the INS, 1880-1930 (ProQuest History Vault)",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://hv.proquest.com/historyvault/hv.jsp?pageid=advanced_ui&module=48990",
     "description": "Historical INS records covering immigration as well as INS’s regulation of prostitution, white slavery, corruption, and sabotage.",
-    "aliases": [
+    "subjects": [
       "Immigration Law"
     ]
   },
@@ -363,76 +401,76 @@
   {
     "name": "Index to Legal Periodicals Retrospective: 1908-1981 (Wilson's)",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://search.ebscohost.com/login.aspx?authtype=ip,uid&custid=s8440629&groupid=main&profile=ehost&defaultdb=lpr",
-    "description": "A searchable index of hundreds of thousands of articles published in legal periodicals in the United States, United Kingdom, Canada, New Zealand, Ireland, and Australia between 1908 and 1981, very useful when searching for older law review"
+    "description": "A searchable index of hundreds of thousands of articles published in legal periodicals in the United States, United Kingdom, Canada, New Zealand, Ireland, and Australia between 1908 and 1981, very useful when searching for older law review articles."
   },
   {
     "name": "Intelligize",
     "url": "https://signin.lexisnexis.com/lnaccess/app/signin?back=https%3A%2F%2Fapps.intelligize.com%3A443%2F&aci=igz",
-    "description": "Intelligize is a powerful regulatory and compliance research tool for SEC filings and deals documents. Intelligize now incorporates Securities Mosaic. Law School faculty and students are eligible for an account: email Iantha Haight to set u"
+    "description": "Intelligize is a powerful regulatory and compliance research tool for SEC filings and deals documents. Intelligize now incorporates Securities Mosaic. Law School faculty and students are eligible for an account: email Iantha Haight to set up."
   },
   {
     "name": "International Encyclopaedia of Laws (IEL) Civil Procedure",
-    "url": "https://kluwerlawonline.com/Encyclopedias/IEL+Civil+Procedure/706",
+    "url": "https://prod.resource.cch.com/resource/scion/id/5Y5RoMYCKR?cpid=WKUS-Legal-Cheetah&uAppCtx=cheetah",
     "description": "Organized by country, each entry discusses the covered nation's rules of civil procedure including legal costs and legal aid, admissibility of evidence, actions and claims, and alternative dispute resolution."
   },
   {
     "name": "International Encyclopaedia of Laws (IEL) Commercial and Economic Law",
-    "url": "https://kluwerlawonline.com/Encyclopedias/IEL+Commercial+and+Economic+Law/710",
+    "url": "https://prod.resource.cch.com/resource/scion/id/8m27Pa0wzl?cpid=WKUS-Legal-Cheetah&uAppCtx=cheetah",
     "description": "Each country report in this encyclopedia discusses the country's law competition (antitrust) law, taxation incentives, credit, and much more."
   },
   {
     "name": "International Encyclopaedia of Laws (IEL) Constitutional Law",
-    "url": "https://kluwerlawonline.com/Encyclopedias/IEL+Constitutional+Law/711",
-    "description": "Organized by country, entries discuss each jurisdiction's sources of constitutional law, organization of the government, and issues such as foreign relations, taxing and spending, military powers, and the relationship between church and sta"
+    "url": "https://prod.resource.cch.com/resource/scion/id/LveLXk2o09?cpid=WKUS-Legal-Cheetah&uAppCtx=cheetah",
+    "description": "Organized by country, entries discuss each jurisdiction's sources of constitutional law, organization of the government, and issues such as foreign relations, taxing and spending, military powers, and the relationship between church and state."
   },
   {
     "name": "International Encyclopaedia of Laws (IEL) Contracts",
-    "url": "https://kluwerlawonline.com/Encyclopedias/IEL+Contracts/712",
+    "url": "https://prod.resource.cch.com/resource/scion/id/5ZLNvWLEXZ?cpid=WKUS-Legal-Cheetah&uAppCtx=cheetah",
     "description": "Organized by country, this encyclopedia discusses each covered country's laws related to public contracts, agency, termination, compromise, suretyship, loans, and more."
   },
   {
     "name": "International Encyclopaedia of Laws (IEL) Corporations and Partnerships",
-    "url": "https://kluwerlawonline.com/Encyclopedias/IEL+Corporations+and+Partnerships/713",
-    "description": "Organized by country, each entry discusses the covered country's laws pertaining to mergers, labor and employment, stock, and more for business entities including limited liability companies, public and closed corporations, multinational co"
+    "url": "https://prod.resource.cch.com/resource/scion/id/h0SY57AL9Y?cpid=WKUS-Legal-Cheetah&uAppCtx=cheetah",
+    "description": "Organized by country, each entry discusses the covered country's laws pertaining to mergers, labor and employment, stock, and more for business entities including limited liability companies, public and closed corporations, multinational corporations, etc."
   },
   {
     "name": "International Encyclopaedia of Laws (IEL) Criminal Law",
-    "url": "https://kluwerlawonline.com/Encyclopedias/IEL+Criminal+Law/731",
+    "url": "https://prod.resource.cch.com/resource/scion/id/4nqs5WdrHZ?cpid=WKUS-Legal-Cheetah&uAppCtx=cheetah",
     "description": "Each country report in this encyclopedia discusses criminal law and procedures in the covered country such as criminal offenses, investigations, pre-trial proceedings, trials, appeals, and punishment or sanctions."
   },
   {
     "name": "International Encyclopaedia of Laws (IEL) Environmental Law",
-    "url": "https://kluwerlawonline.com/Encyclopedias/IEL+Environmental+Law/732",
+    "url": "https://prod.resource.cch.com/resource/scion/id/u1XykiuSF7?cpid=WKUS-Legal-Cheetah&uAppCtx=cheetah",
     "description": "Organized by country, each entry discusses the environmental laws of the covered nation, including laws related to pollution, conservation, land use, liability, and more."
   },
   {
     "name": "International Encyclopaedia of Laws (IEL) Family and Succession Law",
-    "url": "https://kluwerlawonline.com/Encyclopedias/IEL+Family+and+Succession+Law/717",
-    "description": "Organized by country (and including entries on the European Union, Council of Europe, and International Commission on Civil Status), each entry discusses the marital property and success law including assets housed involved in a divorce tha"
+    "url": "https://prod.resource.cch.com/resource/scion/id/OQnXsVKAXK?cpid=WKUS-Legal-Cheetah&uAppCtx=cheetah",
+    "description": "Organized by country (and including entries on the European Union, Council of Europe, and International Commission on Civil Status), each entry discusses the marital property and success law including assets housed involved in a divorce that are located in a foreign country, property recovery by expats and exiles, and heirs of foreign property."
   },
   {
     "name": "International Encyclopaedia of Laws (IEL) Migration Law",
-    "url": "https://kluwerlawonline.com/Encyclopedias/IEL+Migration+Law/719",
+    "url": "https://prod.resource.cch.com/resource/scion/id/jFtlhigxbX?cpid=WKUS-Legal-Cheetah&uAppCtx=cheetah",
     "description": "Provides detailed immigration information and procedures for 19 countries, including Canada, China, Germany, Italy, and the United States."
   },
   {
-    "name": "International Encyclopaedia of Laws (IEL) Privacy and Technology Law (formerly Cyber Law)",
-    "url": "https://kluwerlawonline.com/Encyclopedias/IEL+Privacy+and+Technology+Law/714",
-    "description": "Organized by country, entries in this encyclopedia discuss privacy rights, data protection and access, including health data, regulation of digital markets and digital markets, digital financial services, telecommunications, cybersecurity,"
+    "name": "International Encyclopaedia of Laws (IEL) Privacy and Technology Law",
+    "url": "https://prod.resource.cch.com/resource/scion/id/3CM-Enx9f9?cpid=WKUS-Legal-Cheetah&uAppCtx=cheetah",
+    "description": "Organized by country, entries in this encyclopedia discuss privacy rights, data protection and access, including health data, regulation of digital markets and digital markets, digital financial services, telecommunications, cybersecurity, more."
   },
   {
     "name": "International Encyclopaedia of Laws (IEL) Property and Trust Law",
-    "url": "https://kluwerlawonline.com/Encyclopedias/IEL+Property+and+Trust+Law/726",
+    "url": "https://prod.resource.cch.com/resource/scion/id/CM30IGfGVW?cpid=WKUS-Legal-Cheetah&uAppCtx=cheetah",
     "description": "Organized by country, each entry discusses the covered country's property and trust law legal regimes, including security interests in personal property, immovable property, the administration of property, and so forth."
   },
   {
     "name": "International Encyclopaedia of Laws (IEL) Religion",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=https://kluwerlawonline.com/Encyclopedias/IEL+Religion/728",
-    "description": "A basic description of laws about religion in a wide variety of countries, including Australia, China, Spain, and many more."
+    "url": "https://prod.resource.cch.com/resource/scion/id/2Rlxfpq4ev?cpid=WKUS-Legal-Cheetah&uAppCtx=cheetah",
+    "description": "Discusses laws pertaining to religion in a wide variety of countries, including Australia, China, Spain, and many more."
   },
   {
     "name": "International Encyclopedia of Comparative Law Online",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=https://referenceworks.brillonline.com/browse/international-encyclopedia-of-comparative-law-online",
+    "url": "https://referenceworks.brill.com/display/db/ieco",
     "description": "Hundreds of articles on international comparative law. Subjects covered include world legal systems, private international law, commercial transactions, families, tort, intellectual property, civil procedure, and many more."
   },
   {
@@ -446,9 +484,14 @@
     "description": "Research database for international arbitration decisions."
   },
   {
+    "name": "Law Insider",
+    "url": "https://www.lawinsider.com/user/account",
+    "description": "Database of contracts and contract provisions. Sign up with a law.byu.edu email address to get access."
+  },
+  {
     "name": "Law.com",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://www.law.com",
-    "description": "Legal news website that includes The National Law Journal, The American Lawyer, New York Lawyer, and Legaltech News, among others. Extensive coverage of law firms and legal education. BYU students and faculty can register for individual acc"
+    "description": "Legal news website that includes The National Law Journal, The American Lawyer, New York Lawyer, and Legaltech News, among others. Extensive coverage of law firms and legal education. BYU Law students and faculty can register for individual accounts at https://store.law.com/Registration/Default.aspx?promoCode=PARSITEBRINGHAM or contact Iantha Haight."
   },
   {
     "name": "Law360",
@@ -458,7 +501,7 @@
   {
     "name": "Legal Collection (EBSCO)",
     "url": "https://dbs.lib.byu.edu/legal-collection",
-    "description": "EBSCO's Legal Collection contains almost 250 prestigious, full-text academic legal journals and law reviews, as well as indexing for hundreds more additional journals. If you locate an article you wish to read but the full-text is not avail"
+    "description": "EBSCO's Legal Collection contains almost 250 prestigious, full-text academic legal journals and law reviews, as well as indexing for hundreds more additional journals. If you locate an article you wish to read but the full-text is not available, please request via Interlibrary Loan (ILL) at lawlibrary.byu.edu."
   },
   {
     "name": "Legal Information Source",
@@ -483,7 +526,7 @@
   {
     "name": "Lexis+",
     "url": "http://www.lexisnexis.com/lawschool/",
-    "description": "LexisNexis is an online resource that features access to legal, business, and news sources. A researcher can search Cases, Court Records, Legislative Codes, Legal News, Wire Services, Newspapers, Public Records, and more through LexisNexis."
+    "description": "LexisNexis is an online resource that features access to legal, business, and news sources. A researcher can search Cases, Court Records, Legislative Codes, Legal News, Wire Services, Newspapers, Public Records, and more through LexisNexis. A personal username and password are necessary for this site. For BYU Law Students and Faculty only. An authorized User ID is required."
   },
   {
     "name": "LexisNexis Digital Library",
@@ -493,10 +536,15 @@
   {
     "name": "Lincoln at the Bar",
     "url": "https://dbs.lib.byu.edu/lincoln-bar",
-    "description": "This database contains all extent records for 122 cases in which Lincoln served as counsel in the federal district and circuit courts in Illinois from 1855-1861. Earlier records were destroyed in the Great Chicago Fire of 1871. Part of Gale",
-    "aliases": [
+    "description": "This database contains all extent records for 122 cases in which Lincoln served as counsel in the federal district and circuit courts in Illinois from 1855-1861. Earlier records were destroyed in the Great Chicago Fire of 1871. Part of Gale's Archives Unbound series.",
+    "subjects": [
       "Legal History"
     ]
+  },
+  {
+    "name": "LLMC",
+    "url": "https://discover.llmc.com",
+    "description": "LLMC is a collection of global historical, legal, and governmental publications, including primary and secondary sources. Includes federal, state, territorial, indigenous, foreign and international materials, along with topical collections. Updated often."
   },
   {
     "name": "LLMC Digital (Law Library Microform Consortium)",
@@ -521,7 +569,7 @@
   {
     "name": "Making of Modern Law: Landmark Records and Briefs of the U.S. Courts of Appeals, 1891-1983",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://link.gale.com/apps/MMLR?u=byu_hunter",
-    "description": "Briefs, petitions, transcripts, and more from influential courts of appeals decisions that were never reviewed by the U.S. Supreme Court from 1890 though 1980. This database includes the most recent installment released by the publisher, Pa"
+    "description": "Briefs, petitions, transcripts, and more from influential courts of appeals decisions that were never reviewed by the U.S. Supreme Court from 1890 though 1980. This database includes the most recent installment released by the publisher, Part III: Key Issues from 1907-1983. The first two parts include influential cases that were frequently relied on as precedent. Part III focuses on topics that continue to be flashpoints of American jurisprudence, such as abortion, election law, migration, prisoners rights, voting rights, and civil rights."
   },
   {
     "name": "Making of Modern Law: Legal Treatises, 1800-1926",
@@ -536,7 +584,7 @@
   {
     "name": "Making of Modern Law: Trials, 1600-1926",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://link.gale.com/apps/MMLT?u=byu_hunter",
-    "description": "Official and unofficial (and often salacious and colorful) accounts and records of trials from the United States, the United Kingdom, and Canada, and accounts published in English from non-English speaking countries such as France. Document"
+    "description": "Official and unofficial (and often salacious and colorful) accounts and records of trials from the United States, the United Kingdom, and Canada, and accounts published in English from non-English speaking countries such as France. Documents available include trial transcripts and official records of legislative, administrative, and arbitration proceedings. Law topics include family law and adultery, commercial law, wills, torts, slavery, and treason."
   },
   {
     "name": "Making of Modern Law: U.S. Supreme Court Records and Briefs, 1832-1978",
@@ -556,8 +604,8 @@
   {
     "name": "NAACP Papers: The NAACP's Major Campaigns--Legal Department Files",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://hv.proquest.com/historyvault/hv.jsp?pageid=advanced_ui&module=91549",
-    "description": "The digitized case files of the NAACP’s general counsel and legal department staff for the period from 1956 to 1972. The files document the NAACP’s aggressive campaign to desegregate the United States. The cases pertain to school desegregat",
-    "aliases": [
+    "description": "The digitized case files of the NAACP’s general counsel and legal department staff for the period from 1956 to 1972. The files document the NAACP’s aggressive campaign to desegregate the United States. The cases pertain to school desegregation, abuses of police procedure, employment discrimination, freedom of speech, privacy, freedom of association, and housing discrimination.",
+    "subjects": [
       "Constitutional Law",
       "Legal History"
     ]
@@ -570,17 +618,27 @@
   {
     "name": "New York Times digital edition",
     "url": "https://www.nytimes.com",
-    "description": "All BYU Law students, faculty, and staff can create a personal account for access. To create your account, go to nytimes.com, click the \\\"LOG IN\\\" button. Enter your law school email address. Click \\\"Forgot Password\\\" and create a new password."
+    "description": "All BYU Law students, faculty, and staff can create a personal account for access. To create your account, go to nytimes.com, click the \"LOG IN\" button. Enter your law school email address. Click \"Forgot Password\" and create a new password."
   },
   {
     "name": "Newspaper Source Plus (EBSCO)",
     "url": "http://dbs.lib.byu.edu/news-source-ebsco",
-    "description": "Digital coverage of more than 1,200 newspapers and newswires including the Associated Press, The New York Daily News, The Chicago Tribune, and The Boston Globe, and many international news sources. This database also includes transcripts fo"
+    "description": "Digital coverage of more than 1,200 newspapers and newswires including the Associated Press, The New York Daily News, The Chicago Tribune, and The Boston Globe, and many international news sources. This database also includes transcripts for television and radio news shows including CNN, Fox News, and PBS."
+  },
+  {
+    "name": "NextGen Bar NCBE Sourcebooks",
+    "url": "https://login.byulaw.idm.oclc.org/login?url=https://subscription.westacademic.com/Search?seriesFilter=81",
+    "description": "From the vendor: The NCBE digital Sourcebook series is intended to provide legal educators and examinees with information about which legal concepts and principles are within the scope of doctrine to be assessed in the NextGen bar exam. Each sourcebook in the series relies on sources that should be readily available to educators interested in bar exam coverage."
+  },
+  {
+    "name": "Nolo Self-Help Legal Guides",
+    "url": "https://login.byulaw.idm.oclc.org/login?url=https://research.ebsco.com/c/mqx4aq?db=lir",
+    "description": "Legal Information Source focuses on legal self-help resources including state and federal practice forms as well as the Nolo guides series."
   },
   {
     "name": "Omnitax (CCH AnswerConnect)",
     "url": "https://dbs.lib.byu.edu/cchinternet",
-    "description": "Federal, state, and international tax law, with special sections for accounting and audit, financial and estate planning, and health care compliance and reimbursement. This database is known for the Standard Federal Tax Reporter state tax r"
+    "description": "Federal, state, and international tax law, with special sections for accounting and audit, financial and estate planning, and health care compliance and reimbursement. This database is known for the Standard Federal Tax Reporter state tax reporters that combine tax codes with expert commentary and forms, and the U.S. Master Tax Guide."
   },
   {
     "name": "Oxford Constitutional Law (OXCON)",
@@ -590,12 +648,12 @@
   {
     "name": "Oxford Constitutions of the World",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://oxcon.ouplaw.com/home/OCW",
-    "description": "Contains English-language versions of all of the world's constitutions with commentaries, historical versions, related documents, amendments, and more. NOTE: The \\\"Jurisdictions\\\" tab on the top menu bar is not functional. Instead, click on \\\""
+    "description": "Contains English-language versions of all of the world's constitutions with commentaries, historical versions, related documents, amendments, and more. NOTE: The \"Jurisdictions\" tab on the top menu bar is not functional. Instead, click on \"Browse All,\" \"Geographic Regions,\" or \"Content Type.\" Then filter by jurisdiction using the filters on the left-hand side of the screen."
   },
   {
     "name": "Oxford Encyclopedia of EU Law",
     "url": "https://opil.ouplaw.com/home/OEEUL",
-    "description": "This encyclopedia provides expert high-level analysis of the foundations and concepts of EU law, ranging from aviation, to national parliaments in the EU, to pesticides. The encyclopedia launched in 2022 with 95 articles; over 1000 articles"
+    "description": "This encyclopedia provides expert high-level analysis of the foundations and concepts of EU law, ranging from aviation, to national parliaments in the EU, to pesticides. The encyclopedia launched in 2022 with 95 articles; over 1000 articles are planned and will be released on an on-going basis."
   },
   {
     "name": "Oxford English Dictionary (OED) Online",
@@ -624,38 +682,38 @@
   },
   {
     "name": "Oxford Handbook of International Investment Law",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=http://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780199231386.001.0001/oxfordhb-9780199231386?rskey=pw8BNP&result=4",
-    "description": "Examines the economic and institutional context of the world trading system, its substantive law (including regional trade regimes) and the settlement of disputes. The final part of the book explores the wider framework of the world trading"
+    "url": "https://academic.oup.com/edited-volume/42604",
+    "description": "Examines the economic and institutional context of the world trading system, its substantive law (including regional trade regimes) and the settlement of disputes. The final part of the book explores the wider framework of the world trading system, considering issues including the relationship of the WTO to civil society, the use of economic sanctions, state responsibility, and the regulation of multinational corporations."
   },
   {
     "name": "Oxford Handbook of International Trade Law",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=http://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780199231928.001.0001/oxfordhb-9780199231928?rskey=pw8BNP&result=5",
-    "description": "The Oxford Handbook of International Trade Law contains articles on the world trading system, treaties pertaining to trade, dispute settlement, and the relationship of trade with other issues, including human rights, the environment, and in"
+    "url": "https://academic.oup.com/edited-volume/43515",
+    "description": "The Oxford Handbook of International Trade Law contains articles on the world trading system, treaties pertaining to trade, dispute settlement, and the relationship of trade with other issues, including human rights, the environment, and investment."
   },
   {
     "name": "Oxford Handbook of Jurisprudence and Philosophy of Law",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=http://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780199270972.001.0001/oxfordhb-9780199270972?rskey=pw8BNP&result=6",
+    "url": "https://academic.oup.com/edited-volume/34507",
     "description": "Articles on legal theory, philosophy, and current jurisprudential thinking, such as natural law, formalism, and the philosophy of the common law. It offers an overview of the contending theories and debates alongside original analysis."
   },
   {
     "name": "Oxford Handbook of Legal Studies",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=http://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780199248179.001.0001/oxfordhb-9780199248179?rskey=pw8BNP&result=7",
-    "description": "The Oxford Handbook of Legal Studies provides an overview of legal scholarship at the start of the twenty-first century. The forty-three articles offer original and interpretative accounts of the nature, themes, and trends of research and w"
+    "url": "https://academic.oup.com/edited-volume/28177",
+    "description": "The Oxford Handbook of Legal Studies provides an overview of legal scholarship at the start of the twenty-first century. The forty-three articles offer original and interpretative accounts of the nature, themes, and trends of research and writing about all areas of the law."
   },
   {
     "name": "Oxford Law Journals",
     "url": "https://academic.oup.com/journals/search-results?q=&tax=AcademicSubjects/LAW00010",
-    "description": "Online access to academic journals published by Oxford University Press. Topics include but are not limited to: international law, constitutional law, human rights, immigration, competition law, the European Union, history of law, informati"
+    "description": "Online access to academic journals published by Oxford University Press. Topics include but are not limited to: international law, constitutional law, human rights, immigration, competition law, the European Union, history of law, information technology and privacy, corporate law, jurisprudence, and environmental law."
   },
   {
     "name": "Oxford Public International Law",
     "url": "https://login.byulaw.idm.oclc.org/login?url=http://opil.ouplaw.com/home/ORIL",
-    "description": "Access to Oxford Reports on International Law and Max Planck Encyclopedia of Public International Law. Oxford Reports on International Law contain the text of international court decisions with headnotes, commentary, and English translation"
+    "description": "Access to Oxford Reports on International Law and Max Planck Encyclopedia of Public International Law. Oxford Reports on International Law contain the text of international court decisions with headnotes, commentary, and English translation of key non-English decisions."
   },
   {
     "name": "Oxford Reports on International Courts of General Jurisdiction",
     "url": "https://login.byulaw.idm.oclc.org/login?url=http://opil.ouplaw.com/page/ICGJ/oxford-reports-on-international-courts-of-general-jurisdiction-of-general-jurisdiction",
-    "description": "All contentious and advisory cases from the International Court of Justice and Permanent Court of International Justice, excluding basic orders regarding the setting of time limits for the filing of written and/or oral submissions by the pa"
+    "description": "All contentious and advisory cases from the International Court of Justice and Permanent Court of International Justice, excluding basic orders regarding the setting of time limits for the filing of written and/or oral submissions by the parties."
   },
   {
     "name": "Oxford Reports on International Human Rights Law",
@@ -685,12 +743,12 @@
   {
     "name": "PACER",
     "url": "http://pacer.psc.uscourts.gov/",
-    "description": "Public Access to Court Electronic Records (PACER) provides federal court docket information and filings. BYU Law faculty and students can obtain the password from Iantha Haight but should generally use Bloomberg Law or Lexis Courtlink for d"
+    "description": "Public Access to Court Electronic Records (PACER) provides federal court docket information and filings. BYU Law faculty and students can obtain the password from Iantha Haight but should generally use Bloomberg Law or Lexis Courtlink for dockets and filings first."
   },
   {
     "name": "PAIS International Index",
     "url": "https://dbs.lib.byu.edu/pais-cas",
-    "description": "Useful for foreign and international research. Originally the Public Affairs Information Service, the PAIS International database indexes publications from more than 120 countries on topics like human rights, government, economics, politics"
+    "description": "Useful for foreign and international research. Originally the Public Affairs Information Service, the PAIS International database indexes publications from more than 120 countries on topics like human rights, government, economics, politics, and international relations. Publications include more than 553,300 journal articles, books, government documents, statistical directories, grey literature, research reports, conference reports, publications of international agencies, microfiche, Internet material, and more. Newspapers and newsletters are not indexed. In addition to English, some of the indexed materials are published in French, German, Italian, Portuguese, and Spanish."
   },
   {
     "name": "Philip C. Jessup International Law Moot Court Compendium (HeinOnline)",
@@ -708,8 +766,13 @@
     "description": "The Practising Law Institute's complete collection of treatises, forms, CLE program transcripts, checklists, course handbooks, and more. Content is written by attorneys at top law firms and geared toward practicing attorneys."
   },
   {
+    "name": "Politico Pro Energy News",
+    "url": "https://login.byulaw.idm.oclc.org/login?url=https://subscriber.politicopro.com/policy/energy",
+    "description": "News service covering topics such as federal energy policy, regulation, and infrastructure; natural resources and endangered species; environmental policy and regulation; climate; and international environmental issues."
+  },
+  {
     "name": "Preqin Insights+",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=https://www.preqin.com/login.aspx?al=true&userid=296053&c=594105",
+    "url": "https://pro.preqin.com/dashboard",
     "description": "Annual and quarterly global reports with data on private equity, venture capital, hedge funds, private debt, and more."
   },
   {
@@ -724,14 +787,14 @@
   },
   {
     "name": "ProQuest Congressional Legislative & Executive Publications",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=http://search.proquest.com/congressional",
+    "url": "https://www.proquest.com/congressional",
     "description": "Excellent resource for U.S. federal congressional and executive documents including Congressional bills, hearings, CRS reports, executive orders, presidential proclamations, and more."
   },
   {
     "name": "ProQuest Criminal Justice",
     "url": "https://dbs.lib.byu.edu/pq-cj",
     "description": "Reports, scholarly journals, blogs, and dissertations and theses for the study of crime, its causes and impacts, litigation, and trends.",
-    "aliases": [
+    "subjects": [
       "Criminal Law"
     ]
   },
@@ -748,7 +811,12 @@
   {
     "name": "ProQuest One Business",
     "url": "http://dbs.lib.byu.edu/pq-business",
-    "description": "Scholarly and news articles related to business, economics, accounting, finance, entrepreneurship, and market research. Also company, industry, and country reports. Has company pages gathering articles and resources about a single company i"
+    "description": "Scholarly and news articles related to business, economics, accounting, finance, entrepreneurship, and market research. Also company, industry, and country reports. Has company pages gathering articles and resources about a single company in one place."
+  },
+  {
+    "name": "ProQuest Regulatory Insight + Guidance and Policy",
+    "url": "https://login.byulaw.idm.oclc.org/login?url=https://regulatoryinsight.proquest.com/regulatoryinsight",
+    "description": "Compiles Federal Register articles into regulatory histories for sections of the Code of Federal Regulations (CFR) with links to related Supreme Court cases, legislative histories, and historical agencies. Also contains federal agency guidance and policy documents such as manuals going back prior to 1936."
   },
   {
     "name": "ProQuest Statistical Abstract of the U.S.",
@@ -772,28 +840,28 @@
   },
   {
     "name": "Reconstruction, Jim Crow, and the Enforcement of Federal Law in the South, 1871-1884",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=https://link.gale.com/apps/collection/8SSN/GDSC?u=byu_hunter&id=law",
-    "description": "Part of Gale Primary Sources' Archives Unbound series, this collection contains documents from the south (former Confederate and Border States) about efforts to enforce federal laws relating to former enslaved people. The documents primaril"
+    "url": "https://login.byulaw.idm.oclc.org/login?url=https://link.gale.com/apps/collection/8SSN/GDSC?u=byu_hunter&id=law ",
+    "description": "Part of Gale Primary Sources' Archives Unbound series, this collection contains documents from the south (former Confederate and Border States) about efforts to enforce federal laws relating to former enslaved people. The documents primarily include correspondence from judges, marshals, district attorneys, attorneys general, convicts, and concerned citizens regarding law enforcement."
   },
   {
     "name": "RIA Checkpoint Edge Tax Service",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://checkpoint.riag.com/login?iploc=BYU-LAWSCHOOL",
-    "description": "Tax database with tax law, expert analysis, treatises, news, cases and rulings, etc. Covers federal, state, local and international issues. Includes Bittker & Eustice: Federal Income Taxation of Corporation & Shareholders, the Journal of Ta"
+    "description": "Tax database with tax law, expert analysis, treatises, news, cases and rulings, etc. Covers federal, state, local and international issues. Includes Bittker & Eustice: Federal Income Taxation of Corporation & Shareholders, the Journal of Taxation, Practical Tax Strategies, Estate Planning Journal, Journal of Multi-state Taxation and Incentives, Journal of Taxation of Employee Benefits, and the Journal of International Taxation."
   },
   {
-    "name": "Rocky Mountain Mineral Law Foundation - now the Foundation for Natural Resources and Energy Law (in Fastcase)",
-    "url": "https://byulaw.idm.oclc.org/login?url=https://apps.fastcase.com/PartnerBenefits/?CompanyUID=4bfc5468-0c9e-4664-b042-a5b7f062b7f2&Username=BRIGHAMYOUNGDefaultUser&Firstname=Brigham%20Young&Lastname=University&LogoutURL=http%3a%2f%2fwww.byu.edu",
-    "description": "Formerly known as the Rocky Mountain Mineral Law Foundation, the Foundation for Natural Resources and Energy Law (FNREL) is a collection of annual institute proceedings and journal articles hosted on the Fastcase database. To locate the mat"
+    "name": "Rosenne's Law and Practice of the International Court: 1920-2015 Online Fifth Edition",
+    "url": "https://referenceworks.brill.com/display/db/rose",
+    "description": "A \"monumental treatise\" on the history, role, and cases at the International Court. This massive work covers everything from jurisdiction, to the members of court and their selection, the court's finances, types of proceedings, treaties, intervention by states, and many more topics."
   },
   {
     "name": "Sabin Americana: History of the Americas, 1500-1926",
     "url": "https://dbs.lib.byu.edu/sabin-archive-gale",
-    "description": "Historical works, including legal commentaries, about the Americas published throughout the world from 1500-1926. Topics include exploration, trade, colonialism, slavery and abolition, the western movement, Native Americans, military action"
+    "description": "Historical works, including legal commentaries, about the Americas published throughout the world from 1500-1926. Topics include exploration, trade, colonialism, slavery and abolition, the western movement, Native Americans, military actions and much more."
   },
   {
     "name": "Security Issues Online (Alexander Street)",
     "url": "https://search.alexanderstreet.com/secu",
-    "description": "A diverse collection of resources, including maps, manuscripts, letters, videos, books, and related web resources organized by security events and areas such as the Cuban Missile Crisis, the Iran-Contra Affair, and China and International R"
+    "description": "A diverse collection of resources, including maps, manuscripts, letters, videos, books, and related web resources organized by security events and areas such as the Cuban Missile Crisis, the Iran-Contra Affair, and China and International Relations. Intelligence and espionage are the most prominent themes, but additional themes include biological weapons, cyber-security, disaster planning, insurgency, and more."
   },
   {
     "name": "Slavery and Anti-Slavery: A Transnational Archive",
@@ -804,7 +872,7 @@
     "name": "Slavery and the Law",
     "url": "https://dbs.lib.byu.edu/slavery-law",
     "description": "Legislation, petitions, and judicial cases involving slaves and slavery in the southern United States from 1775-1867.",
-    "aliases": [
+    "subjects": [
       "Legal History"
     ]
   },
@@ -816,7 +884,7 @@
   {
     "name": "Slavery, the Slave Trade, and Law and Order in 19th Century America, 1636-1880",
     "url": "https://hv.proquest.com/historyvault/hv.jsp?pageid=advanced_ui&module=52143",
-    "description": "This ProQuest History Vault module contains primary source documentation of the slave trade in the British colonies and the United States, as well as letters received by the U.S. Attorney General regarding runaway slaves, slave trades, and"
+    "description": "This ProQuest History Vault module contains primary source documentation of the slave trade in the British colonies and the United States, as well as letters received by the U.S. Attorney General regarding runaway slaves, slave trades, and 19th-century legal issues including land claims, piracy, and mail theft."
   },
   {
     "name": "Social Science Premium Collection (ProQuest)",
@@ -826,7 +894,7 @@
   {
     "name": "Social Sciences Citation Index (SSCI): Web of Science",
     "url": "https://dbs.lib.byu.edu/ssci-web-science",
-    "description": "The Web of Science accesses the Science Citation Index (SCI), Social Science Citation Index (SSCI), and Arts and Humanitites Citation Index (AHCI) databases, gathered from over 8,500 scholarly journals. Searches for records by topic, author"
+    "description": "The Web of Science accesses the Science Citation Index (SCI), Social Science Citation Index (SSCI), and Arts and Humanitites Citation Index (AHCI) databases, gathered from over 8,500 scholarly journals. Searches for records by topic, author, source title, author address, cited author, citedwork, cited year can be performed separately or combined. Articles are linked to other articles of the same topic."
   },
   {
     "name": "SSRN (Social Science Research Network)",
@@ -851,12 +919,17 @@
   {
     "name": "Tax Notes",
     "url": "https://www.taxnotes.com",
-    "description": "Digital version of Tax Analysts’ Tax Notes magazine with coverage and analysis of legislative tax proposals, court decisions, regulatory pronouncements, and new trends in the administration of federal, state, and international tax law. BYU"
+    "description": "Digital version of Tax Analysts’ Tax Notes magazine with coverage and analysis of legislative tax proposals, court decisions, regulatory pronouncements, and new trends in the administration of federal, state, and international tax law. BYU Law faculty and students can use this link to register for an account using their @law.byu.edu email address. REGISTRATION ONLY WORKS OFF-CAMPUS."
+  },
+  {
+    "name": "TRAC - Transactional Records Access Clearinghouse",
+    "url": "https://login.byulaw.idm.oclc.org/login?url=https://tracreports.org",
+    "description": "TRAC gathers and analyzes data about the staffing, spending, and enforcement activities of the federal government. It contains data about immigration, the FBI, DEA, IRS, ATF, and federal judges."
   },
   {
     "name": "Trends & Policy: U.S. Civil Rights (ProQuest)",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://trendspolicy.proquest.com/civilrights",
-    "description": "The U.S. Civil Rights module of ProQuest's Trends & Policy series collects primary legal sources, news, statistics, academic articles, and more and organizes them by event and topic. This collection contains topic modules including the Amer"
+    "description": "The U.S. Civil Rights module of ProQuest's Trends & Policy series collects primary legal sources, news, statistics, academic articles, and more and organizes them by event and topic. This collection contains topic modules including the Americans with Disabilities Act, freedom of religion, Jim Crow laws, the Voting Rights Act (1965), and much more. Helpful features include timelines."
   },
   {
     "name": "Trends & Policy: U.S. Criminal Justice (ProQuest)",
@@ -866,7 +939,7 @@
   {
     "name": "Trends & Policy: U.S. Environment (ProQuest)",
     "url": "https://dbs.lib.byu.edu/environ-trends",
-    "description": "The ProQuest Trends and Policy series presents sources like news, documents, data, and legislation into a timeline format by topic. Topics include Fracking and Oil Production, Native Americans and Natural Resources, Environmental Justice, a"
+    "description": "The ProQuest Trends and Policy series presents sources like news, documents, data, and legislation into a timeline format by topic. Topics include Fracking and Oil Production, Native Americans and Natural Resources, Environmental Justice, and many more."
   },
   {
     "name": "Trends & Policy: U.S. Healthcare (ProQuest)",
@@ -879,6 +952,11 @@
     "description": "Resources about immigration in the United States including news, timelines, legal documents, scholarly articles and data organized by topic or event."
   },
   {
+    "name": "Trends & Policy: U.S. Taxes and the IRS",
+    "url": "https://trendspolicy.proquest.com/trendspolicy/taxesandtheirs",
+    "description": "This database contains legal documents, statistics, newspaper articles, and other sources on the history of U.S. taxation and the IRS organized by topic with timelines. Topics include tariffs, the individual income tax, the Earned Income Tax credit, tax and war, and taxation under the U.S. Constitution."
+  },
+  {
     "name": "U.S. Congressional Serial Set (Readex/Newsbank)",
     "url": "https://dbs.lib.byu.edu/congress-serial",
     "description": "Digital versions of the bound volumes containing the reports, documents, and journals of the U.S. Senate and House of Representatives from 1817-1994."
@@ -886,12 +964,17 @@
   {
     "name": "U.S. Intelligence on Europe, 1945-1995",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://primarysources.brillonline.com/browse/us-intelligence-on-europe",
-    "description": "Thousands of formerly classified U.S. government documents detailing the U.S. intelligence community’s activities in Europe, including Eastern Europe, Turkey and Cyprus, covering the time period from the end of World War II to the fall of t"
+    "description": "Thousands of formerly classified U.S. government documents detailing the U.S. intelligence community’s activities in Europe, including Eastern Europe, Turkey and Cyprus, covering the time period from the end of World War II to the fall of the Iron Curtain and later."
+  },
+  {
+    "name": "U.S. Intelligence on the Middle East, 1945-2009 (Brill)",
+    "url": "https://www.degruyterbrill.com/database/umeo/html",
+    "description": "Previously classified documents shedding light on the spying and analytic efforts of U.S. intelligence in the Middle East, the Near East, and North Africa covering the years 1945-2009. Topics include the 2002-2003 Iraqi Weapons of Mass Destruction (WMD) assessments, the Global War on Terror, the Iraq War, and Iran’s nuclear program."
   },
   {
     "name": "U.S. Law Week (Bloomberg Law)",
     "url": "https://www.bloomberglaw.com/bloomberglawnews/us-law-week",
-    "description": "News coverage of the nation's most significant legal events, featuring significant cases and key legislative, regulatory, and pre-decisional developments across all areas of the law."
+    "description": "News coverage of the nation's most significant legal events, featuring significant cases and key legislative, regulatory, and pre-decisional developments across all areas of the law. BYU Law students and faculty can register for a password here: https://www.bloomberglaw.com/activate"
   },
   {
     "name": "U.S. Newsstream (ProQuest)",
@@ -910,17 +993,22 @@
   },
   {
     "name": "Vault Law (free registration for BYU Law students required)",
-    "url": "https://firsthand.co/library/themes/vault-law",
+    "url": "https://vault.com/library/themes/vault-law",
     "description": "Contains Vault guidebooks, law firm profiles, industry and occupation profiles, and career advice. Now part of the Firsthand website."
   },
   {
     "name": "VitalLaw (Formerly Cheetah)",
     "url": "https://login.byulaw.idm.oclc.org/login?url=https://my.vitallaw.com",
-    "description": "Primary and secondary sources including treatises, cases, statutes, regulations, and chart builders on a variety of topics including federal and state securities law, litigation, transportation, and more. Formerly known as Cheetah. From pub"
+    "description": "Primary and secondary sources including treatises, cases, statutes, regulations, and chart builders on a variety of topics including federal and state securities law, litigation, transportation, and more. Formerly known as Cheetah. From publisher Wolters Kluwer."
+  },
+  {
+    "name": "vLex (formerly vLex Justis)",
+    "url": "https://justis.vlex.com/",
+    "description": "Extensive database of foreign legal materials, excellent for foreign, international, and comparative research. Also includes U.S. caselaw and other materials."
   },
   {
     "name": "vLex Justis",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=https://vlex.com/account/login_ip",
+    "url": "https://justis.vlex.com/",
     "description": "Database for foreign law research."
   },
   {
@@ -930,28 +1018,28 @@
   },
   {
     "name": "Washington Post",
-    "url": "https://login.byulaw.idm.oclc.org/login?url=https://www.washingtonpost.com",
-    "description": "Major U.S. newspaper with a special focus on American politics and government in addition to significant coverage of international events and cultural topics. Law students and faculty can sign up for an individual account at https://www.was"
+    "url": "https://www.washingtonpost.com/subscribe/signin/edu-access/",
+    "description": "Create a personal account with your law school email address or click \"Continue with SSO\" to login with BYU Law School Okta credentials. Major U.S. newspaper with a special focus on American politics and government in addition to significant coverage of international events and cultural topics. Contact Melanie Brown with questions."
   },
   {
     "name": "Web of Science",
     "url": "http://dbs.lib.byu.edu/web-science-isi",
-    "description": "Locate citations to scholarly articles. The Web of Science has the Science Citation Index (SCI), Social Science Citation Index (SSCI), and Arts and Humanities Citation Index (AHCI) databases, gathered from over 9,300 scholarly journals from"
+    "description": "Locate citations to scholarly articles. The Web of Science has the Science Citation Index (SCI), Social Science Citation Index (SSCI), and Arts and Humanities Citation Index (AHCI) databases, gathered from over 9,300 scholarly journals from 1974 on."
   },
   {
     "name": "Westlaw",
-    "url": "http://www.lawschool.westlaw.com/",
-    "description": "Online legal research service providing access to a large collection of statutes, case law, treatises, and journal articles, as well as current news articles and business information. A personal username and password are necessary for this"
+    "url": "https://lawschool.westlaw.com/",
+    "description": "Online legal research service providing access to a large collection of statutes, case law, treatises, and journal articles, as well as current news articles and business information. A personal username and password are necessary for this site."
   },
   {
     "name": "Women and Social Movements in the United States, 1600-2000 (Alexander Street)",
     "url": "https://dbs.lib.byu.edu/women-us-1600-2000",
-    "description": "Offers the second quarterly publication of new document projects and documents on Women and Social Movements in the United States. Currently includes 52 document projects, 30 lesson plans or document-based questions, and 18,500 pages of add"
+    "description": "Offers the second quarterly publication of new document projects and documents on Women and Social Movements in the United States. Currently includes 52 document projects, 30 lesson plans or document-based questions, and 18,500 pages of additional full-text documents."
   },
   {
     "name": "WomensLaw.org",
     "url": "https://www.womenslaw.org/",
-    "description": "Information about resources for victims of domestic violence."
+    "description": "WomensLaw.org was founded in February 2000 by people interested in seeing the power of the Internet help survivors of domestic violence. WomensLaw.org provides state-specific legal information and resources for survivors of domestic violence. There is also a confidential Email Hotline to offer direct support to survivors, their advocates, friends and family members."
   },
   {
     "name": "World Religion Database",
@@ -966,6 +1054,6 @@
   {
     "name": "Xchange Case Search (Utah Trial Courts)",
     "url": "https://pubapps.utcourts.gov/XchangeWEB/",
-    "description": "Xchange provides access to Utah state district court dockets and documents. Available to BYU Law School faculty and students for educational use only (including info needed for bar exam applications). Contact haighti@law.byu.edu for access"
+    "description": "Xchange provides access to Utah state district court dockets and documents. Available to BYU Law School faculty and students for educational use only (including info needed for bar exam applications). Contact haighti@law.byu.edu for access credentials."
   }
 ]
