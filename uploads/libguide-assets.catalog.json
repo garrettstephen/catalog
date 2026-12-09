@@ -41384,7 +41384,7 @@
       "Reference Assistant URL List"
     ],
     "owner": "Walker, Rikki",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -73491,14 +73491,14 @@
   },
   "fiji_case_law_and_legislation_database": {
     "name": "Fiji Case Law and Legislation Database",
-    "url": "http://www.paclii.org/countries/fj.html",
+    "url": "https://www.paclii.org/countries/fj.html",
     "description": "Fiji Case Law and Legislation Database",
     "subjects": [
       "FCIL Fiji",
       "FCIL Statutes/Legislation"
     ],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2018-05-04",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -105263,14 +105263,14 @@
   },
   "the_laws_of_fiji_official_government_site": {
     "name": "The Laws of Fiji (Official Government Site)",
-    "url": "https://www.laws.gov.fj/",
+    "url": "https://www.laws.gov.fj/#/",
     "description": "The Laws of Fiji (Official Government Site)",
     "subjects": [
       "FCIL Fiji",
       "FCIL Statutes/Legislation"
     ],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2023-11-03",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -110306,14 +110306,14 @@
   },
   "supreme_court_decisions": {
     "name": "Supreme Court Decisions",
-    "url": "https://eswatinilii.org/judgments/SZSC/",
+    "url": "https://www.fsmlaw.org/fsm/decisions/index.htm",
     "description": "Bangladesh Supreme Court",
     "subjects": [
       "FCIL Burundi",
       "FCIL Case Law"
     ],
     "owner": "Walker, Rikki",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -115039,14 +115039,14 @@
   },
   "parliament": {
     "name": "Parliament",
-    "url": "https://www.worldlii.org/catalog/50657.html",
+    "url": "https://data.ipu.org/content/ethiopia?chamber_id=13390",
     "description": "Aruba Parliament",
     "subjects": [
       "FCIL Ethiopia",
       "FCIL Government & Miscellaneous"
     ],
     "owner": "Walker, Rikki",
-    "updated": "2026-10-13",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 403,
     "isLibGuideAsset": true
@@ -115059,8 +115059,8 @@
       "FCIL Ethiopia",
       "FCIL Government & Miscellaneous"
     ],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2024-03-16",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 403,
     "isLibGuideAsset": true
@@ -115115,8 +115115,8 @@
       "FCIL Federated States of Micronesia",
       "FCIL Government & Miscellaneous"
     ],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2024-03-17",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -115129,8 +115129,8 @@
       "FCIL Federated States of Micronesia",
       "FCIL Government & Miscellaneous"
     ],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2024-03-17",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -115171,8 +115171,8 @@
       "FCIL Federated States of Micronesia",
       "FCIL Government & Miscellaneous"
     ],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2024-03-17",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -115185,8 +115185,8 @@
       "FCIL Constitution",
       "FCIL Fiji"
     ],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2024-03-17",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -115255,8 +115255,8 @@
       "FCIL Fiji",
       "FCIL Regulations"
     ],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2024-03-18",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -120111,11 +120111,11 @@
   },
   "food_and_agricultural_law": {
     "name": "Food and Agricultural Law",
-    "url": "https://www.fao.org/faolex/en/countries/ETH",
+    "url": "https://www.fao.org/faolex/en/countries/FJI",
     "description": "Bangladesh Agriculture Laws",
     "subjects": [],
     "owner": "Walker, Rikki",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -120353,11 +120353,11 @@
   },
   "constitution_english": {
     "name": "Constitution (English)",
-    "url": "https://www.africa.upenn.edu/Hornet/Ethiopian_Constitution.html",
+    "url": "https://www.paclii.org/fm/legis/consol_act/cotfsom468/",
     "description": "Bahrain Constitution (English) 2012",
     "subjects": [],
     "owner": "Walker, Rikki",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -123862,11 +123862,11 @@
   },
   "international_labor_organization_legislation": {
     "name": "International Labor Organization: Legislation",
-    "url": "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/results?p2_country_filter=BLZ&p2_keyword_search_filter=&p2_subject_classification_filter=&p2_published_year_filter=&p2_home_flag=Y&p2_published_year_filter_value=&p2_published_on=&clear=2",
+    "url": "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/results?p2_country_filter=FJI",
     "description": "ILO NATLEX database entry listing national labor, social security, and related human rights legislation for the United States.",
     "subjects": [],
     "owner": "Walker, Rikki",
-    "updated": "2026-10-13",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 403,
     "isLibGuideAsset": true
@@ -125798,22 +125798,22 @@
   },
   "court_of_appeals_decisions": {
     "name": "Court of Appeals Decisions",
-    "url": "https://www.commonlii.org/my/cases/MYCA/",
+    "url": "https://www.paclii.org/fj/cases/FJCA/",
     "description": "Court of Appeal of Malaysia",
     "subjects": [],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-06-01",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
   },
   "high_court_decisions": {
     "name": "High Court Decisions",
-    "url": "https://www.commonlii.org/my/cases/MYMHC/",
+    "url": "https://www.paclii.org/fj/cases/FJHC/",
     "description": "High Court of Malaya",
     "subjects": [],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-06-01",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -126568,11 +126568,11 @@
   },
   "embassy_in_the_united_states": {
     "name": "Embassy in the United States",
-    "url": "https://monacodc.org/homeusa7.html",
+    "url": "https://ethiopianembassy.org/",
     "description": "Homepage - U.S. Embassy in Mauritania",
     "subjects": [],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-06-01",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -127503,11 +127503,11 @@
   },
   "selected_regulations": {
     "name": "Selected Regulations",
-    "url": "https://www.worldlii.org/catalog/51875.html",
+    "url": "https://www.fsmlaw.org/fsm/regulations/index.htm",
     "description": "LIST OF SELECTED REGULATIONS Law Moldova",
     "subjects": [],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-08-31",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -129681,11 +129681,11 @@
   },
   "supreme_court_cases": {
     "name": "Supreme Court Cases",
-    "url": "https://www.paclii.org/pg/cases/PGSC/",
+    "url": "https://www.paclii.org/fj/cases/FJSC/",
     "description": "Supreme Court of Nauru",
     "subjects": [],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-09-09",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "is_pdf": false,
     "status": 200,
     "isLibGuideAsset": true
@@ -138449,8 +138449,8 @@
     "url": "https://www.fsmgov.org/ovmis.html",
     "description": "Department of Foreign Affairs",
     "subjects": [],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2024-03-17",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "isLibGuideAsset": true
   },
   "asset_75847549": {
@@ -140867,11 +140867,11 @@
   },
   "asset_83045567": {
     "name": "Consolidated Legislation",
-    "url": "https://www.paclii.org/pg/legis/consol_act/",
+    "url": "https://www.paclii.org/fj/legis/consol_act/",
     "description": "",
     "subjects": [],
-    "owner": "(FCIL Librarian), Kristen Clarke Kellems",
-    "updated": "2026-09-09",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "isLibGuideAsset": true
   },
   "asset_83045584": {
@@ -141182,11 +141182,11 @@
   },
   "asset_83060406": {
     "name": "Supreme Court Rules",
-    "url": "https://lib.byu.edu/search/law/record/cat.7755883.item.7755883-1001",
+    "url": "https://www.fsmlaw.org/fsm/rules/index.htm",
     "description": "",
     "subjects": [],
-    "owner": "Campbell, Bree",
-    "updated": "2025-11-19",
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "isLibGuideAsset": true
   },
   "asset_83066077": {
@@ -141848,11 +141848,11 @@
   },
   "asset_83121664": {
     "name": "Government Website",
-    "url": "http://www.vlada.hr/",
+    "url": "https://gov.fm/",
     "description": "",
     "subjects": [],
     "owner": "Walker, Rikki",
-    "updated": "2026-11-02",
+    "updated": "2026-12-04",
     "isLibGuideAsset": true
   },
   "asset_83121667": {
@@ -158791,6 +158791,348 @@
     "subjects": [],
     "owner": "Walker, Rikki",
     "updated": "2026-12-01",
+    "isLibGuideAsset": true
+  },
+  "asset_87103910": {
+    "name": "House of People Representatives",
+    "url": "https://www.hopr.gov.et/",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87104276": {
+    "name": "Freedom in the World 2023 Country Report: Ethiopia",
+    "url": "https://freedomhouse.org/country/ethiopia/freedom-world/2023",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87104408": {
+    "name": "UN in Action- Ethiopia",
+    "url": "https://unsdg.un.org/un-in-action/ethiopia",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105608": {
+    "name": "Constitution of Chuuk",
+    "url": "https://fsmlaw.org/chuuk/constitution/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105632": {
+    "name": "Constitution of Kosrae",
+    "url": "https://www.fsmlaw.org/kosrae/constitution/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105641": {
+    "name": "Constitution of Pohnpei",
+    "url": "https://www.fsmlaw.org/pohnpei/constitution/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105652": {
+    "name": "Constitution of Yap",
+    "url": "https://fsmlaw.org/yap/constitution/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105663": {
+    "name": "Legal Information System",
+    "url": "https://www.fsmlaw.org/fsm/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105689": {
+    "name": "Sessional Legislation",
+    "url": "https://www.paclii.org/fj/legis/num_act/",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105694": {
+    "name": "Consolidation Legislation",
+    "url": "https://www.paclii.org/fm/legis/consol_act/",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105700": {
+    "name": "Code of the Federated States of Micronesia",
+    "url": "https://www.fsmlaw.org/fsm/code/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105745": {
+    "name": "Chuuk State Code",
+    "url": "https://www.fsmlaw.org/chuuk/code/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105781": {
+    "name": "Kosrae State Code",
+    "url": "https://www.fsmlaw.org/kosrae/code/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105795": {
+    "name": "Yap State Code",
+    "url": "https://www.fsmlaw.org/yap/code/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105819": {
+    "name": "Public Laws",
+    "url": "https://www.paclii.org/fm/indices/legis/FMC_2014_TOC.html",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105854": {
+    "name": "Compact of Free Association",
+    "url": "https://www.fsmlaw.org/compact/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105871": {
+    "name": "Pohnpei State Code",
+    "url": "https://www.fsmlaw.org/pohnpei/code/pdf/pohnpei%20state%202012%20code.pdf",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105943": {
+    "name": "State of Chuuk (State Regulations)",
+    "url": "https://www.fsmlaw.org/chuuk/regulations/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87105965": {
+    "name": "State of Kosrae (State Regulations)",
+    "url": "https://www.fsmlaw.org/kosrae/regulations/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87106046": {
+    "name": "State of Yap (State Regulations)",
+    "url": "https://www.fsmlaw.org/pohnpei/regulations/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87106092": {
+    "name": "Chuuk State Court Rules",
+    "url": "https://www.fsmlaw.org/chuuk/rules/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87106121": {
+    "name": "Kosrae State Court Rules",
+    "url": "https://www.fsmlaw.org/kosrae/rules/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87106129": {
+    "name": "Pohnpei Supreme Court  Rules",
+    "url": "https://www.fsmlaw.org/pohnpei/rules/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87106143": {
+    "name": "Yap State Court Rules",
+    "url": "https://www.fsmlaw.org/yap/rules/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87106175": {
+    "name": "State of Chuuk State Court Decisions",
+    "url": "https://www.fsmlaw.org/chuuk/decisions/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87106181": {
+    "name": "State of Kosrae (State Court Decisions)",
+    "url": "https://www.fsmlaw.org/kosrae/decisions/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87106192": {
+    "name": "State of Pohnpei (State Court Decisions)",
+    "url": "https://www.fsmlaw.org/pohnpei/decisions/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87106198": {
+    "name": "State of Yap (State Court Decisions)",
+    "url": "https://www.fsmlaw.org/yap/decisions/index.htm",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87106212": {
+    "name": "U.S Embassy in the Federated States of Micronesia",
+    "url": "https://fm.usembassy.gov/",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87106969": {
+    "name": "Freedom in the World 2023 Country Report: Micronesia",
+    "url": "https://freedomhouse.org/country/micronesia/freedom-world/2023",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87106993": {
+    "name": "World Factbook- Micronesia",
+    "url": "https://www.cia.gov/stories/story/spotlighting-the-world-factbook-as-we-bid-a-fond-farewell/",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87107376": {
+    "name": "Constitutional Amendment Act of 1997",
+    "url": "https://www.paclii.org/fj/legis/num_act/ca1997268/",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87107434": {
+    "name": "Legislation (Alternate Site) ",
+    "url": "https://www.worldlii.org/catalog/2837.html",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87107466": {
+    "name": "Independence Act of 1970",
+    "url": "https://www.legislation.gov.uk/sld/1209863",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87107630": {
+    "name": "United Kingdom Legislation for Fiji",
+    "url": "https://www.paclii.org/fj/legis/fj-uk_act/",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87107667": {
+    "name": "Treaties and Agreements",
+    "url": "https://www.parliament.gov.fj/treaties/",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87107854": {
+    "name": "Customs Regulation",
+    "url": "https://www.trade.gov/country-commercial-guides/fiji-customs-regulations",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
+    "isLibGuideAsset": true
+  },
+  "asset_87108004": {
+    "name": "Magistrates Court Decision",
+    "url": "https://www.paclii.org/fj/cases/FJMC/",
+    "description": "",
+    "subjects": [],
+    "owner": "Walker, Rikki",
+    "updated": "2026-12-04",
     "isLibGuideAsset": true
   }
 }
